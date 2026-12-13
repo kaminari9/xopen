@@ -62,7 +62,8 @@ python3 -m http.server 8000
 - 完善中文 / 日文文案与翻译
 - 改进静态站生成器、自动化筛选算法或前端交互
 
-详细 JSON 字段说明与提交流程请见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+详细 JSON 字段说明与提交流程请见 [CONTRIBUTING.md](CONTRIBUTING.md)。  
+项目纠错、合作或维护者联系请发邮件至 [i@xopen.io](mailto:i@xopen.io)。
 
 ## 开源协议
 

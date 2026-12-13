@@ -126,6 +126,8 @@ Contributions are warmly welcomed — whether you want to suggest a missing `Ope
 
 Please read [CONTRIBUTING.md](CONTRIBUTING.md) for the exact JSON schemas and editorial guidelines.
 
+For maintainer inquiries, corrections, or collaboration, reach out at [i@xopen.io](mailto:i@xopen.io).
+
 ---
 
 ## License

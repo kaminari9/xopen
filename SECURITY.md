@@ -15,6 +15,6 @@ Security issues in scope include:
 
 Please **do not** open a public issue for security vulnerabilities.
 
-Instead, report privately via **GitHub Security Advisories** ("Report a vulnerability" under the Security tab of `kaminari9/xopen`).
+Instead, report privately via **GitHub Security Advisories** ("Report a vulnerability" under the Security tab of `kaminari9/xopen`) or email [i@xopen.io](mailto:i@xopen.io).
 
 We aim to acknowledge reports within **72 hours** and publish a fix promptly once verified.
