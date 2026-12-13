@@ -1,0 +1,46 @@
+name: Suggest an Open Alternative
+description: Recommend an open-source replacement for a proprietary tool on xopen.io/alternatives.html
+title: "[Alternative] "
+labels: ["alternatives", "submission"]
+body:
+  - type: input
+    id: proprietary
+    attributes:
+      label: Proprietary Tool Being Replaced
+      placeholder: e.g. Notion, Datadog, 1Password
+    validations:
+      required: true
+  - type: input
+    id: alternative
+    attributes:
+      label: Open-Source Alternative Name
+      placeholder: e.g. AppFlowy
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Project Website or Repository URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License
+      placeholder: e.g. MIT, Apache-2.0, AGPL-3.0
+    validations:
+      required: true
+  - type: checkboxes
+    id: self_host
+    attributes:
+      label: Deployment
+      options:
+        - label: Can be self-hosted
+  - type: textarea
+    id: note
+    attributes:
+      label: Why People Switch
+      description: Briefly describe what makes this open-source alternative a strong replacement.
+    validations:
+      required: true

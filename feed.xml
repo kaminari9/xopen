@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>xopen · Open Family</title>
+    <link>https://xopen.io/</link>
+    <description>New entries in the xopen Open Family directory, plus raw radar finds. Auto-checked every 3 days.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 27 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://xopen.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>opendashboards (radar)</title>
+      <link>https://opendashboards.com</link>
+      <guid isPermaLink="false">https://xopen.io/open-family.html#radar-opendashboards</guid>
+      <category>Radar</category>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Open Source Claude Dashboards</description>
+    </item>
+    <item>
+      <title>OpenScreens (radar)</title>
+      <link>https://github.com/burakgon/OpenScreens/releases/latest</link>
+      <guid isPermaLink="false">https://xopen.io/open-family.html#radar-openscreens</guid>
+      <category>Radar</category>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Remote desktop for Mac, iPhone and iPad. Free and open source. Controls Macs with Apple&#x27;s High Performance screen sharing, and Linux, Windows and Raspberry Pi over VNC…</description>
+    </item>
+    <item>
+      <title>openCalory (radar)</title>
+      <link>https://opencalory.vercel.app</link>
+      <guid isPermaLink="false">https://xopen.io/open-family.html#radar-opencalory</guid>
+      <category>Radar</category>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Free, self-hostable, offline-first calorie &amp; macro tracker PWA with adaptive TDEE, SQLite/Turso sync, and BYOK AI meal scanning.</description>
+    </item>
+    <item>
+      <title>Openly (radar)</title>
+      <link>https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist/</link>
+      <guid isPermaLink="false">https://xopen.io/open-family.html#radar-openly</guid>
+      <category>Radar</category>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Anthropic Staff Openly Talk About ‘Taking Over the World’, Claims Max Tegmark</description>
+    </item>
+    <item>
+      <title>OpenVorld (radar)</title>
+      <link>https://openvorld.com</link>
+      <guid isPermaLink="false">https://xopen.io/open-family.html#radar-openvorld</guid>
+      <category>Radar</category>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <description>An open-source harness for AI agents, shown as a living pixel-art world. Every project is a vorld: a crew, a shared folder, and writs you approve. Local-first.</description>
+    </item>
+    <item>
+      <title>openpromoter (radar)</title>
+      <link>https://openpromoter.com</link>
+      <guid isPermaLink="false">https://xopen.io/open-family.html#radar-openpromoter</guid>
+      <category>Radar</category>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Open-source affiliate and referral program software for SaaS. A self-hosted alternative to Rewardful, FirstPromoter and Tolt with Stripe, Paddle and Lemon Squeezy…</description>
+    </item>
+    <item>
+      <title>openfabriq (radar)</title>
+      <link>https://openfabriq.dev</link>
+      <guid isPermaLink="false">https://xopen.io/open-family.html#radar-openfabriq</guid>
+      <category>Radar</category>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Your AI software factory, as code: agents that triage, implement, review and fix your GitHub repository, described in readable files and run with Claude Code on your…</description>
+    </item>
+    <item>
+      <title>openshot (radar)</title>
+      <link>https://brownlucia.github.io/openshot/</link>
+      <guid isPermaLink="false">https://xopen.io/open-family.html#radar-openshot</guid>
+      <category>Radar</category>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Openshot for Windows 10/11. Edits video clips on a timeline with drag-and-drop trimming, transitions, titles and audio tracks, then exports finished projects to…</description>
+    </item>
+    <item>
+      <title>openfilm</title>
+      <link>https://openfilm.dev</link>
+      <guid isPermaLink="false">https://xopen.io/open-family.html#openfilm</guid>
+      <category>Directory</category>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
+      <description>The open source AI video agent: turns any coding agent into a video agent, with an editor to change anything it makes. Auto-discovered from GitHub.</description>
+    </item>
+    <item>
+      <title>OpenDots</title>
+      <link>https://www.copilotkit.ai/opendots</link>
+      <guid isPermaLink="false">https://xopen.io/open-family.html#opendots</guid>
+      <category>Directory</category>
+      <pubDate>Sun, 04 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Your always-on AI coworkers that move between text, calls, and Slack. Auto-discovered from GitHub.</description>
+    </item>
+    <item>
+      <title>OpenWAM</title>
+      <link>https://openwam-official.github.io/</link>
+      <guid isPermaLink="false">https://xopen.io/open-family.html#openwam</guid>
+      <category>Directory</category>
+      <pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
+      <description>An open, modular framework for systematic world–action model pretraining; the official research code. Auto-discovered from GitHub.</description>
+    </item>
+    <item>
+      <title>openbot</title>
+      <link>https://www.copilotkit.ai/openbot</link>
+      <guid isPermaLink="false">https://xopen.io/open-family.html#openbot</guid>
+      <category>Directory</category>
+      <pubDate>Thu, 20 Aug 2026 00:00:00 +0000</pubDate>
+      <description>Open-source AI coworkers that each get a computer of their own — a browser, files and tools — with every action decided before it happens and recorded after. Works with any AG-UI agent. Auto-discovered from GitHub.</description>
+    </item>
+    <item>
+      <title>OpenMausBot</title>
+      <link>https://www.supamaus.com/products/openmausbot</link>
+      <guid isPermaLink="false">https://xopen.io/open-family.html#openmausbot</guid>
+      <category>Directory</category>
+      <pubDate>Fri, 14 Aug 2026 00:00:00 +0000</pubDate>
+      <description>Open-source Grok Bot alternative with a virtual machine that bots can use. Auto-discovered from GitHub.</description>
+    </item>
+    <item>
+      <title>Open Design</title>
+      <link>https://open-design.ai</link>
+      <guid isPermaLink="false">https://xopen.io/open-family.html#open-design</guid>
+      <category>Directory</category>
+      <pubDate>Thu, 06 Aug 2026 00:00:00 +0000</pubDate>
+      <description>Local-first design workspace that turns your coding agent into the design engine — prototypes, decks, and pages exported as real HTML, PDF, or PPTX.</description>
+    </item>
+    <item>
+      <title>OpenBB</title>
+      <link>https://openbb.co</link>
+      <guid isPermaLink="false">https://xopen.io/open-family.html#openbb</guid>
+      <category>Directory</category>
+      <pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate>
+      <description>Open data platform for investment research — market data, analytics, and an API built for analysts, quants, and agents.</description>
+    </item>
+    <item>
+      <title>OpenChatCut</title>
+      <link>https://openchatcut.com</link>
+      <guid isPermaLink="false">https://xopen.io/open-family.html#openchatcut</guid>
+      <category>Directory</category>
+      <pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate>
+      <description>Local-first conversational video editor with a professional multi-track timeline, agent skills, and MCP integration.</description>
+    </item>
+    <item>
+      <title>OpenCost</title>
+      <link>https://opencost.io</link>
+      <guid isPermaLink="false">https://xopen.io/open-family.html#opencost</guid>
+      <category>Directory</category>
+      <pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate>
+      <description>CNCF cost monitoring for Kubernetes and cloud spend, with per-workload attribution instead of one opaque invoice.</description>
+    </item>
+    <item>
+      <title>OpenCut</title>
+      <link>https://opencut.app</link>
+      <guid isPermaLink="false">https://xopen.io/open-family.html#opencut</guid>
+      <category>Directory</category>
+      <pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate>
+      <description>Open-source video editor for web and desktop — multi-track timeline, no watermark, and a real alternative to closed editors.</description>
+    </item>
+    <item>
+      <title>Apache OpenDAL</title>
+      <link>https://opendal.apache.org</link>
+      <guid isPermaLink="false">https://xopen.io/open-family.html#opendal</guid>
+      <category>Directory</category>
+      <pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate>
+      <description>One data access layer for every storage backend — S3, GCS, HDFS, and dozens more behind a single API.</description>
+    </item>
+    <item>
+      <title>OpenLLMetry</title>
+      <link>https://www.traceloop.com/openllmetry</link>
+      <guid isPermaLink="false">https://xopen.io/open-family.html#openllmetry</guid>
+      <category>Directory</category>
+      <pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate>
+      <description>OpenTelemetry-based observability for LLM and agent apps — traces, prompts, token cost, and quality signals.</description>
+    </item>
+  </channel>
+</rss>

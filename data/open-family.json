@@ -1,0 +1,1953 @@
+{
+  "updated": "2026-11-27",
+  "entries": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "url": "https://openai.com",
+      "logo": "/assets/brands/openai-symbol.svg",
+      "category": "ai",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Frontier models, developer APIs, ChatGPT, and agent-facing tools. The reference point for many modern Open* apps.",
+          "chips": [
+            "models",
+            "API",
+            "agents"
+          ]
+        },
+        "zh": {
+          "desc": "前沿模型、开发者 API、ChatGPT 和 agent 工具；很多现代 Open* 应用的参照点。",
+          "chips": [
+            "模型",
+            "API",
+            "agents"
+          ]
+        },
+        "ja": {
+          "desc": "フロンティアモデル、開発者 API、ChatGPT、エージェント向けツール。多くの現代的な Open* アプリの基準点です。",
+          "chips": [
+            "models",
+            "API",
+            "agents"
+          ]
+        }
+      },
+      "logo_bg": "dark"
+    },
+    {
+      "id": "open-webui",
+      "name": "Open WebUI",
+      "url": "https://openwebui.com",
+      "logo": "/assets/brands/openwebui.webp",
+      "category": "ai",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Self-hosted AI interface for local and cloud models, with tools, prompts, documents, RAG, and team workflows.",
+          "chips": [
+            "self-hosted",
+            "LLM UI",
+            "Ollama"
+          ]
+        },
+        "zh": {
+          "desc": "自托管 AI 界面，连接本地和云端模型，支持工具、提示词、文档、RAG 和团队工作流。",
+          "chips": [
+            "自托管",
+            "LLM UI",
+            "Ollama"
+          ]
+        },
+        "ja": {
+          "desc": "ローカルモデルとクラウドモデルを扱えるセルフホスト AI UI。ツール、プロンプト、文書、RAG、チームワークフローに対応します。",
+          "chips": [
+            "self-hosted",
+            "LLM UI",
+            "Ollama"
+          ]
+        }
+      },
+      "repo": "open-webui/open-webui",
+      "stars": 159700,
+      "license": "NOASSERTION",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "url": "https://openrouter.ai",
+      "logo": "/assets/brands/openrouter-original.webp",
+      "category": "ai",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Model routing and API access across many providers. Useful when comparing behavior, price, and availability.",
+          "chips": [
+            "router",
+            "models",
+            "API"
+          ]
+        },
+        "zh": {
+          "desc": "跨模型供应商的路由和 API 入口，适合比较模型行为、价格和可用性。",
+          "chips": [
+            "路由",
+            "模型",
+            "API"
+          ]
+        },
+        "ja": {
+          "desc": "複数のモデル提供者を横断するルーティングと API 入口。挙動、価格、可用性の比較に使いやすいサービスです。",
+          "chips": [
+            "router",
+            "models",
+            "API"
+          ]
+        }
+      }
+    },
+    {
+      "id": "openmemory",
+      "name": "OpenMemory",
+      "url": "https://mem0.ai/openmemory",
+      "logo": "/assets/brands/openmemory.png",
+      "category": "ai",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Memory layer for coding agents and MCP workflows, aimed at keeping useful context available across sessions.",
+          "chips": [
+            "memory",
+            "MCP",
+            "agents"
+          ]
+        },
+        "zh": {
+          "desc": "面向编码 agent 和 MCP 工作流的记忆层，用来跨会话保留有用上下文。",
+          "chips": [
+            "记忆",
+            "MCP",
+            "agents"
+          ]
+        },
+        "ja": {
+          "desc": "コーディング エージェント と MCP ワークフロー向けの記憶レイヤー。セッションをまたいで有用な文脈を残します。",
+          "chips": [
+            "memory",
+            "MCP",
+            "agents"
+          ]
+        }
+      },
+      "repo": "mem0ai/mem0",
+      "stars": 69554,
+      "license": "Apache-2.0",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "open-deep-research",
+      "name": "Open Deep Research",
+      "url": "https://github.com/langchain-ai/open_deep_research",
+      "logo": "/assets/brands/opendeepresearch.png",
+      "category": "ai",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Configurable research agent from LangChain for bringing your own models, search tools, and MCP servers.",
+          "chips": [
+            "research",
+            "agents",
+            "MCP"
+          ]
+        },
+        "zh": {
+          "desc": "LangChain 的可配置研究 agent，可接入自己的模型、搜索工具和 MCP 服务器。",
+          "chips": [
+            "研究",
+            "agents",
+            "MCP"
+          ]
+        },
+        "ja": {
+          "desc": "LangChain の設定可能な リサーチエージェント。自分のモデル、検索ツール、MCP サーバーを組み合わせられます。",
+          "chips": [
+            "research",
+            "agents",
+            "MCP"
+          ]
+        }
+      },
+      "repo": "langchain-ai/open_deep_research",
+      "stars": 12676,
+      "license": "MIT",
+      "pushed": "2026-08-10"
+    },
+    {
+      "id": "opencv",
+      "name": "OpenCV",
+      "url": "https://opencv.org",
+      "logo": "/assets/brands/opencv.svg",
+      "category": "ai",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Open source computer vision library for image processing, machine perception, deep learning, and edge AI work.",
+          "chips": [
+            "computer vision",
+            "AI",
+            "library"
+          ]
+        },
+        "zh": {
+          "desc": "开源计算机视觉库，用于图像处理、机器感知、深度学习和边缘 AI。",
+          "chips": [
+            "计算机视觉",
+            "AI",
+            "库"
+          ]
+        },
+        "ja": {
+          "desc": "画像処理、機械知覚、深層学習、エッジ AI に使われるオープンソースのコンピュータビジョンライブラリです。",
+          "chips": [
+            "computer vision",
+            "AI",
+            "library"
+          ]
+        }
+      },
+      "logo_bg": "dark",
+      "repo": "opencv/opencv",
+      "stars": 91749,
+      "license": "Apache-2.0",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "openhands",
+      "name": "OpenHands",
+      "url": "https://www.openhands.one",
+      "logo": "/assets/brands/openhands.webp",
+      "category": "devtools",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Open platform for cloud coding agents, with CLI, SDK, web workflows, and model-agnostic agent orchestration.",
+          "chips": [
+            "coding agents",
+            "SDK",
+            "cloud"
+          ]
+        },
+        "zh": {
+          "desc": "面向云端编码 agent 的开放平台，包含 CLI、SDK、Web 工作流和模型无关的编排能力。",
+          "chips": [
+            "编码 agents",
+            "SDK",
+            "云"
+          ]
+        },
+        "ja": {
+          "desc": "クラウド型コーディング エージェント のオープンプラットフォーム。CLI、SDK、Web ワークフロー、モデル非依存の編成を備えます。",
+          "chips": [
+            "coding agents",
+            "SDK",
+            "cloud"
+          ]
+        }
+      },
+      "last_failed": "2026-11-27",
+      "repo": "OpenHands/OpenHands",
+      "stars": 94467,
+      "license": "MIT",
+      "pushed": "2026-11-27",
+      "fail_count": 11,
+      "hidden": true,
+      "hidden_reason": "unreachable"
+    },
+    {
+      "id": "open-swe",
+      "name": "Open SWE",
+      "url": "https://github.com/langchain-ai/open-swe",
+      "logo": "/assets/brands/openswe.png",
+      "category": "devtools",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Open-source framework for internal coding agents with cloud sandboxes, workflow triggers, subagents, and PR creation.",
+          "chips": [
+            "coding agents",
+            "sandboxes",
+            "PRs"
+          ]
+        },
+        "zh": {
+          "desc": "内部编码 agent 框架，支持云沙箱、工作流触发、子 agent 编排和自动创建 PR。",
+          "chips": [
+            "编码 agents",
+            "沙箱",
+            "PR"
+          ]
+        },
+        "ja": {
+          "desc": "社内向け コーディングエージェント のオープンソースフレームワーク。クラウドサンドボックス、ワークフロートリガー、サブエージェント、PR 作成に対応します。",
+          "chips": [
+            "coding agents",
+            "sandboxes",
+            "PRs"
+          ]
+        }
+      },
+      "repo": "langchain-ai/open-swe",
+      "stars": 11271,
+      "license": "MIT",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "url": "https://opencode.ai",
+      "logo": "/assets/brands/opencode-original.webp",
+      "category": "devtools",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Open source coding agent for terminal, IDE, and desktop workflows, with broad model-provider support.",
+          "chips": [
+            "terminal",
+            "coding",
+            "agents"
+          ]
+        },
+        "zh": {
+          "desc": "开源编码 agent，覆盖终端、IDE 和桌面工作流，并支持多种模型供应商。",
+          "chips": [
+            "终端",
+            "编码",
+            "agents"
+          ]
+        },
+        "ja": {
+          "desc": "ターミナル、IDE、デスクトップのワークフローを扱うオープンソース コーディングエージェント。幅広いモデルプロバイダーに対応します。",
+          "chips": [
+            "terminal",
+            "coding",
+            "agents"
+          ]
+        }
+      },
+      "repo": "anomalyco/opencode",
+      "stars": 229638,
+      "license": "MIT",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "open-lovable",
+      "name": "Open Lovable",
+      "url": "https://open-lovable.com",
+      "logo": "/assets/brands/openlovable.webp",
+      "category": "devtools",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Open-source AI website-to-app builder that turns existing sites into React and Next.js application code.",
+          "chips": [
+            "app builder",
+            "React",
+            "Next.js"
+          ]
+        },
+        "zh": {
+          "desc": "开源 AI 网站转应用构建器，把现有网站转成 React 和 Next.js 应用代码。",
+          "chips": [
+            "应用构建",
+            "React",
+            "Next.js"
+          ]
+        },
+        "ja": {
+          "desc": "既存のサイトを React と Next.js のアプリコードに変換する、オープンソースの AI アプリビルダー。",
+          "chips": [
+            "app builder",
+            "React",
+            "Next.js"
+          ]
+        }
+      },
+      "repo": "firecrawl/open-lovable",
+      "stars": 28963,
+      "license": "MIT",
+      "pushed": "2026-10-09"
+    },
+    {
+      "id": "openfeature",
+      "name": "OpenFeature",
+      "url": "https://openfeature.dev",
+      "logo": "/assets/brands/openfeature.png",
+      "category": "devtools",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Vendor-neutral feature flag specification and SDK ecosystem for keeping product rollout logic portable.",
+          "chips": [
+            "feature flags",
+            "CNCF",
+            "SDKs"
+          ]
+        },
+        "zh": {
+          "desc": "供应商中立的功能开关规范和 SDK 生态，让产品发布逻辑保持可迁移。",
+          "chips": [
+            "功能开关",
+            "CNCF",
+            "SDK"
+          ]
+        },
+        "ja": {
+          "desc": "フィーチャーフラグのためのベンダー中立な仕様と SDK エコシステム。プロダクトのロールアウトロジックを移植しやすくします。",
+          "chips": [
+            "feature flags",
+            "CNCF",
+            "SDKs"
+          ]
+        }
+      },
+      "repo": "open-feature/spec",
+      "stars": 1301,
+      "license": "Apache-2.0",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "openclaw",
+      "name": "OpenClaw",
+      "url": "https://openclaw.ai",
+      "logo": "/assets/brands/openclaw-fixed.svg",
+      "category": "devtools",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Open-source personal AI agent that actually does things for you, on any OS and any platform.",
+          "chips": [
+            "agents",
+            "skills",
+            "workflows"
+          ]
+        },
+        "zh": {
+          "desc": "开源的个人 AI 智能体，能真正替你动手做事，支持任意操作系统和平台。",
+          "chips": [
+            "agents",
+            "skills",
+            "工作流"
+          ]
+        },
+        "ja": {
+          "desc": "実際に作業をこなしてくれるオープンソースのパーソナル AI エージェント。あらゆる OS とプラットフォームで動作します。",
+          "chips": [
+            "agents",
+            "skills",
+            "workflows"
+          ]
+        }
+      },
+      "by_xopen": false,
+      "repo": "openclaw/openclaw",
+      "stars": 395354,
+      "license": "MIT",
+      "pushed": "2026-11-27",
+      "related": {
+        "url": "/claw/",
+        "label": {
+          "en": "xopen’s OpenClaw ecosystem guide",
+          "zh": "本站的 OpenClaw 生态导航",
+          "ja": "xopen の OpenClaw エコシステムガイド"
+        }
+      }
+    },
+    {
+      "id": "openmanus",
+      "name": "OpenManus",
+      "url": "https://github.com/openmanus-ai",
+      "logo": "/assets/brands/openmanus.png",
+      "category": "devtools",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Open implementation path for general AI agent experiments inspired by the newer autonomous-agent wave.",
+          "chips": [
+            "agents",
+            "automation",
+            "research"
+          ]
+        },
+        "zh": {
+          "desc": "通用 AI agent 实验的开放实现路径，受到新一轮 autonomous-agent 浪潮启发。",
+          "chips": [
+            "agents",
+            "自动化",
+            "研究"
+          ]
+        },
+        "ja": {
+          "desc": "近年の自律型エージェントの流れに触発された、汎用 AI エージェント実験のためのオープンな実装。",
+          "chips": [
+            "agents",
+            "automation",
+            "research"
+          ]
+        }
+      },
+      "repo": "FoundationAgents/OpenManus",
+      "stars": 59050,
+      "license": "MIT",
+      "pushed": "2026-11-02"
+    },
+    {
+      "id": "openstack",
+      "name": "OpenStack",
+      "url": "https://www.openstack.org",
+      "logo": "/assets/brands/openstack-original.svg",
+      "category": "infra",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Open infrastructure for cloud computing. A foundational name for private cloud and infrastructure control.",
+          "chips": [
+            "cloud",
+            "compute",
+            "platform"
+          ]
+        },
+        "zh": {
+          "desc": "开放云计算基础设施，适合私有云和需要基础设施控制权的场景。",
+          "chips": [
+            "云",
+            "计算",
+            "平台"
+          ]
+        },
+        "ja": {
+          "desc": "クラウドコンピューティングのためのオープンなインフラ基盤。プライベートクラウドとインフラ制御の代表的なプロジェクトです。",
+          "chips": [
+            "cloud",
+            "compute",
+            "platform"
+          ]
+        }
+      },
+      "logo_bg": "dark",
+      "repo": "openstack/openstack",
+      "stars": 6082,
+      "license": "Apache-2.0",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "opentofu",
+      "name": "OpenTofu",
+      "url": "https://opentofu.org",
+      "logo": "/assets/brands/opentofu-original.png",
+      "category": "infra",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Open infrastructure-as-code project for provisioning and managing cloud resources with a familiar workflow.",
+          "chips": [
+            "IaC",
+            "cloud",
+            "automation"
+          ]
+        },
+        "zh": {
+          "desc": "开放的基础设施即代码项目，用熟悉的工作流配置和管理云资源。",
+          "chips": [
+            "IaC",
+            "云",
+            "自动化"
+          ]
+        },
+        "ja": {
+          "desc": "クラウドリソースを宣言的に作成・管理する、オープンな IaC（Infrastructure as Code）プロジェクト。",
+          "chips": [
+            "IaC",
+            "cloud",
+            "automation"
+          ]
+        }
+      },
+      "repo": "opentofu/opentofu",
+      "stars": 31024,
+      "license": "MPL-2.0",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "opensearch",
+      "name": "OpenSearch",
+      "url": "https://opensearch.org",
+      "logo": "/assets/brands/opensearch-original.png",
+      "category": "infra",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Search, observability, and analytics stack for searchable systems and operational dashboards.",
+          "chips": [
+            "search",
+            "logs",
+            "analytics"
+          ]
+        },
+        "zh": {
+          "desc": "搜索、可观测性和分析栈，适合搜索系统和运维仪表盘。",
+          "chips": [
+            "搜索",
+            "日志",
+            "分析"
+          ]
+        },
+        "ja": {
+          "desc": "検索、可観測性、分析のスタック。検索システムと運用ダッシュボードに向いています。",
+          "chips": [
+            "search",
+            "logs",
+            "analytics"
+          ]
+        }
+      },
+      "repo": "opensearch-project/OpenSearch",
+      "stars": 14084,
+      "license": "Apache-2.0",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "openwrt",
+      "name": "OpenWrt",
+      "url": "https://openwrt.org",
+      "logo": "/assets/brands/openwrt.svg",
+      "category": "infra",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Linux-based embedded operating system for routers and network devices with writable packages and deep control.",
+          "chips": [
+            "routers",
+            "embedded Linux",
+            "networking"
+          ]
+        },
+        "zh": {
+          "desc": "面向路由器和网络设备的嵌入式 Linux 系统，提供可写包管理和深度控制。",
+          "chips": [
+            "路由器",
+            "嵌入式 Linux",
+            "网络"
+          ]
+        },
+        "ja": {
+          "desc": "ルーターとネットワーク機器向けの Linux ベース組み込み OS。書き込み可能な パッケージ 管理と深い制御を提供します。",
+          "chips": [
+            "routers",
+            "embedded Linux",
+            "networking"
+          ]
+        }
+      },
+      "last_failed": "2026-10-16",
+      "repo": "openwrt/openwrt",
+      "stars": 29382,
+      "license": "NOASSERTION",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "openbao",
+      "name": "OpenBao",
+      "url": "https://openbao.org",
+      "logo": "/assets/brands/openbao.webp",
+      "category": "security",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Open-source secrets manager and Vault fork for secret storage, dynamic credentials, and encryption services.",
+          "chips": [
+            "secrets",
+            "OpenSSF",
+            "Vault fork"
+          ]
+        },
+        "zh": {
+          "desc": "开源密钥管理器和 Vault 分支，用于密钥存储、动态凭证和加密服务。",
+          "chips": [
+            "密钥",
+            "OpenSSF",
+            "Vault fork"
+          ]
+        },
+        "ja": {
+          "desc": "オープンソースのシークレット管理ツールで、Vault のフォーク。シークレットの保管、動的クレデンシャル、暗号化サービスに使えます。",
+          "chips": [
+            "secrets",
+            "OpenSSF",
+            "Vault fork"
+          ]
+        }
+      },
+      "repo": "openbao/openbao",
+      "stars": 9282,
+      "license": "MPL-2.0",
+      "pushed": "2026-11-26"
+    },
+    {
+      "id": "openfga",
+      "name": "OpenFGA",
+      "url": "https://openfga.dev",
+      "logo": "/assets/brands/openfga.png",
+      "category": "security",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Fine-grained authorization system inspired by Zanzibar-style relationship-based access control.",
+          "chips": [
+            "authz",
+            "permissions",
+            "RBAC"
+          ]
+        },
+        "zh": {
+          "desc": "细粒度授权系统，基于类似 Zanzibar 的关系型访问控制模型。",
+          "chips": [
+            "授权",
+            "权限",
+            "RBAC"
+          ]
+        },
+        "ja": {
+          "desc": "Zanzibar 方式の関係ベースアクセス制御（ReBAC）に着想を得た、きめ細かな認可システム。",
+          "chips": [
+            "authz",
+            "permissions",
+            "RBAC"
+          ]
+        }
+      },
+      "repo": "openfga/openfga",
+      "stars": 6203,
+      "license": "Apache-2.0",
+      "pushed": "2026-11-25"
+    },
+    {
+      "id": "openssl",
+      "name": "OpenSSL",
+      "url": "https://www.openssl.org",
+      "logo": "/assets/brands/openssl-original.svg",
+      "category": "security",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Cryptography and TLS infrastructure used across the web. Not glamorous, but very much load-bearing.",
+          "chips": [
+            "TLS",
+            "crypto",
+            "security"
+          ]
+        },
+        "zh": {
+          "desc": "支撑大量互联网系统的密码学和 TLS 基础设施，不耀眼但非常关键。",
+          "chips": [
+            "TLS",
+            "密码学",
+            "安全"
+          ]
+        },
+        "ja": {
+          "desc": "Web 全体を支える暗号と TLS のインフラ。目立たないが、非常に重要な基盤です。",
+          "chips": [
+            "TLS",
+            "crypto",
+            "security"
+          ]
+        }
+      },
+      "logo_bg": "dark",
+      "repo": "openssl/openssl",
+      "stars": 31557,
+      "license": "Apache-2.0",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "openvpn",
+      "name": "OpenVPN",
+      "url": "https://www.openvpn.net",
+      "logo": "/assets/brands/openvpn-original.svg",
+      "category": "security",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Secure networking and VPN tooling for private access, remote operations, and network control.",
+          "chips": [
+            "VPN",
+            "network",
+            "access"
+          ]
+        },
+        "zh": {
+          "desc": "安全网络和 VPN 工具，适合私有访问、远程运维和网络控制。",
+          "chips": [
+            "VPN",
+            "网络",
+            "访问"
+          ]
+        },
+        "ja": {
+          "desc": "プライベートアクセス、リモート運用、ネットワーク制御のための、安全なネットワークと VPN のツール群。",
+          "chips": [
+            "VPN",
+            "network",
+            "access"
+          ]
+        }
+      },
+      "logo_bg": "dark",
+      "repo": "OpenVPN/openvpn",
+      "stars": 14882,
+      "license": "NOASSERTION",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "openbsd",
+      "name": "OpenBSD",
+      "url": "https://www.openbsd.org",
+      "logo": "/assets/brands/openbsd-original.webp",
+      "category": "security",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Operating system project known for security focus, correctness, and a deeply opinionated engineering culture.",
+          "chips": [
+            "OS",
+            "security",
+            "systems"
+          ]
+        },
+        "zh": {
+          "desc": "以安全、正确性和强工程文化著称的操作系统项目。",
+          "chips": [
+            "OS",
+            "安全",
+            "系统"
+          ]
+        },
+        "ja": {
+          "desc": "セキュリティ重視、正確さ、こだわり抜いたエンジニアリング文化で知られるオペレーティングシステム。",
+          "chips": [
+            "OS",
+            "security",
+            "systems"
+          ]
+        }
+      },
+      "repo": "openbsd/src",
+      "stars": 3954,
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "opentelemetry",
+      "name": "OpenTelemetry",
+      "url": "https://opentelemetry.io",
+      "logo": "/assets/brands/opentelemetry.svg",
+      "category": "observability",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Vendor-neutral observability framework for traces, metrics, logs, APIs, SDKs, collectors, and instrumentation.",
+          "chips": [
+            "CNCF",
+            "traces",
+            "metrics"
+          ]
+        },
+        "zh": {
+          "desc": "供应商中立的可观测性框架，覆盖 trace、metric、log、API、SDK、collector 和埋点。",
+          "chips": [
+            "CNCF",
+            "traces",
+            "metrics"
+          ]
+        },
+        "ja": {
+          "desc": "トレース、メトリクス、ログを扱う、ベンダー中立の可観測性フレームワーク。API、SDK、コレクター、計装をそろえています。",
+          "chips": [
+            "CNCF",
+            "traces",
+            "metrics"
+          ]
+        }
+      },
+      "logo_bg": "dark",
+      "repo": "open-telemetry/opentelemetry-collector",
+      "stars": 7815,
+      "license": "Apache-2.0",
+      "pushed": "2026-11-26"
+    },
+    {
+      "id": "openobserve",
+      "name": "OpenObserve",
+      "url": "https://openobserve.ai",
+      "logo": "/assets/brands/openobserve.webp",
+      "category": "observability",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Open-source observability platform for logs, metrics, traces, dashboards, alerts, pipelines, and frontend monitoring.",
+          "chips": [
+            "logs",
+            "traces",
+            "dashboards"
+          ]
+        },
+        "zh": {
+          "desc": "开源可观测性平台，覆盖日志、指标、追踪、仪表盘、告警、管道和前端监控。",
+          "chips": [
+            "日志",
+            "追踪",
+            "仪表盘"
+          ]
+        },
+        "ja": {
+          "desc": "ログ、メトリクス、トレース、ダッシュボード、アラート、パイプライン、フロントエンド監視をまとめたオープンソースの可観測性プラットフォーム。",
+          "chips": [
+            "logs",
+            "traces",
+            "dashboards"
+          ]
+        }
+      },
+      "repo": "openobserve/openobserve",
+      "stars": 23199,
+      "license": "AGPL-3.0",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "openreplay",
+      "name": "OpenReplay",
+      "url": "https://openreplay.com",
+      "logo": "/assets/brands/openreplay.webp",
+      "category": "observability",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Self-hosted session replay and product analytics for seeing user behavior and debugging frontend issues.",
+          "chips": [
+            "session replay",
+            "analytics",
+            "frontend"
+          ]
+        },
+        "zh": {
+          "desc": "自托管会话回放和产品分析，用来观察用户行为并调试前端问题。",
+          "chips": [
+            "会话回放",
+            "分析",
+            "前端"
+          ]
+        },
+        "ja": {
+          "desc": "ユーザーの行動確認とフロントエンドのデバッグに使える、セルフホスト型のセッションリプレイとプロダクト分析。",
+          "chips": [
+            "session replay",
+            "analytics",
+            "frontend"
+          ]
+        }
+      },
+      "repo": "openreplay/openreplay",
+      "stars": 13198,
+      "license": "NOASSERTION",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "openstatus",
+      "name": "openstatus",
+      "url": "https://www.openstatus.dev",
+      "logo": "/assets/brands/openstatus.webp",
+      "category": "observability",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Open-source status page and uptime monitoring for teams that need transparent incident communication.",
+          "chips": [
+            "status page",
+            "uptime",
+            "incidents"
+          ]
+        },
+        "zh": {
+          "desc": "开源状态页和可用性监控，适合需要透明事故沟通的团队。",
+          "chips": [
+            "状态页",
+            "uptime",
+            "事故"
+          ]
+        },
+        "ja": {
+          "desc": "障害情報を透明に伝えたいチームのための、オープンソースのステータスページと稼働監視。",
+          "chips": [
+            "status page",
+            "uptime",
+            "incidents"
+          ]
+        }
+      },
+      "repo": "openstatusHQ/openstatus",
+      "stars": 9285,
+      "license": "AGPL-3.0",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "openpanel",
+      "name": "OpenPanel",
+      "url": "https://openpanel.dev",
+      "logo": "/assets/brands/openpanel.webp",
+      "category": "observability",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Open-source web and product analytics with event tracking, funnels, retention, and privacy-first reporting.",
+          "chips": [
+            "analytics",
+            "funnels",
+            "privacy"
+          ]
+        },
+        "zh": {
+          "desc": "开源 Web 和产品分析工具，支持事件追踪、漏斗、留存和隐私优先报表。",
+          "chips": [
+            "分析",
+            "漏斗",
+            "隐私"
+          ]
+        },
+        "ja": {
+          "desc": "イベント計測、ファネル、リテンション、プライバシー重視のレポートを備えた、オープンソースの Web・プロダクト分析。",
+          "chips": [
+            "analytics",
+            "funnels",
+            "privacy"
+          ]
+        }
+      },
+      "repo": "Openpanel-dev/openpanel",
+      "stars": 7335,
+      "license": "AGPL-3.0",
+      "pushed": "2026-11-25"
+    },
+    {
+      "id": "openstreetmap",
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org",
+      "logo": "/assets/brands/openstreetmap-original.svg",
+      "category": "knowledge",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Collaborative map data for the world. A public knowledge layer for products, research, and civic tooling.",
+          "chips": [
+            "maps",
+            "data",
+            "community"
+          ]
+        },
+        "zh": {
+          "desc": "协作式世界地图数据，是产品、研究和公共工具的重要知识层。",
+          "chips": [
+            "地图",
+            "数据",
+            "社区"
+          ]
+        },
+        "ja": {
+          "desc": "世界中の人が共同でつくる地図データ。プロダクト、研究、市民向けツールを支える公共の知識基盤です。",
+          "chips": [
+            "maps",
+            "data",
+            "community"
+          ]
+        }
+      },
+      "logo_bg": "dark",
+      "repo": "openstreetmap/openstreetmap-website",
+      "stars": 2907,
+      "license": "GPL-2.0",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "openfreemap",
+      "name": "OpenFreeMap",
+      "url": "https://openfreemap.org",
+      "logo": "/assets/brands/openfreemap.webp",
+      "category": "knowledge",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Open-source map hosting path for displaying custom OpenStreetMap-based maps in websites and apps.",
+          "chips": [
+            "maps",
+            "tiles",
+            "hosting"
+          ]
+        },
+        "zh": {
+          "desc": "开源地图托管路径，用于在网站和应用中展示基于 OpenStreetMap 的自定义地图。",
+          "chips": [
+            "地图",
+            "瓦片",
+            "托管"
+          ]
+        },
+        "ja": {
+          "desc": "OpenStreetMap ベースの独自地図を Web サイトやアプリに表示するための、オープンソースの地図ホスティング。",
+          "chips": [
+            "maps",
+            "tiles",
+            "hosting"
+          ]
+        }
+      },
+      "repo": "hyperknot/openfreemap",
+      "stars": 6532,
+      "license": "NOASSERTION",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "openalex",
+      "name": "OpenAlex",
+      "url": "https://openalex.org",
+      "logo": "/assets/brands/openalex.png",
+      "category": "knowledge",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Open catalog of the global research system, with scholarly works, authors, institutions, citations, and APIs.",
+          "chips": [
+            "research",
+            "API",
+            "scholarly data"
+          ]
+        },
+        "zh": {
+          "desc": "全球研究系统的开放目录，覆盖论文、作者、机构、引用和 API。",
+          "chips": [
+            "研究",
+            "API",
+            "学术数据"
+          ]
+        },
+        "ja": {
+          "desc": "世界の研究活動を網羅するオープンなカタログ。論文、著者、機関、引用を扱い、API も提供しています。",
+          "chips": [
+            "research",
+            "API",
+            "scholarly data"
+          ]
+        }
+      }
+    },
+    {
+      "id": "opensanctions",
+      "name": "OpenSanctions",
+      "url": "https://www.opensanctions.org",
+      "logo": "/assets/brands/opensanctions.webp",
+      "category": "knowledge",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "Open-source database of sanctions, watchlists, and politically exposed persons for screening and research.",
+          "chips": [
+            "compliance",
+            "watchlists",
+            "data"
+          ]
+        },
+        "zh": {
+          "desc": "开源制裁、观察名单和政治公众人物数据库，用于筛查和研究。",
+          "chips": [
+            "合规",
+            "名单",
+            "数据"
+          ]
+        },
+        "ja": {
+          "desc": "制裁対象、ウォッチリスト、重要な公的地位にある人物（PEPs）を収録したオープンソースのデータベース。スクリーニングや調査に使えます。",
+          "chips": [
+            "compliance",
+            "watchlists",
+            "data"
+          ]
+        }
+      },
+      "repo": "opensanctions/opensanctions",
+      "stars": 885,
+      "license": "MIT",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "open-library",
+      "name": "Open Library",
+      "url": "https://openlibrary.org",
+      "logo": "/assets/brands/openlibrary-original.webp",
+      "category": "knowledge",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-06-20",
+      "i18n": {
+        "en": {
+          "desc": "An open catalog for books and reading. Open systems are cultural infrastructure too.",
+          "chips": [
+            "books",
+            "catalog",
+            "public data"
+          ]
+        },
+        "zh": {
+          "desc": "开放图书和阅读目录。开放系统也可以是文化基础设施。",
+          "chips": [
+            "图书",
+            "目录",
+            "公共数据"
+          ]
+        },
+        "ja": {
+          "desc": "本と読書のためのオープンなカタログ。オープンな仕組みは、文化のインフラでもあります。",
+          "chips": [
+            "books",
+            "catalog",
+            "public data"
+          ]
+        }
+      },
+      "last_failed": "2026-11-21",
+      "repo": "internetarchive/openlibrary",
+      "stars": 6989,
+      "license": "AGPL-3.0",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "opencut",
+      "name": "OpenCut",
+      "url": "https://opencut.app",
+      "logo": "/assets/brands/opencut-auto.png",
+      "category": "devtools",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-08-05",
+      "i18n": {
+        "en": {
+          "desc": "Open-source video editor for web and desktop — multi-track timeline, no watermark, and a real alternative to closed editors.",
+          "chips": [
+            "video editor",
+            "web",
+            "self-host"
+          ]
+        },
+        "zh": {
+          "desc": "开源视频剪辑工具，网页和桌面都能用：多轨时间线、无水印，是闭源剪辑软件的可用替代。",
+          "chips": [
+            "视频剪辑",
+            "网页",
+            "自托管"
+          ]
+        },
+        "ja": {
+          "desc": "Web とデスクトップで動くオープンソースの動画編集ツール。マルチトラックのタイムラインを備え、ウォーターマークは入りません。",
+          "chips": [
+            "video editor",
+            "web",
+            "self-host"
+          ]
+        }
+      },
+      "repo": "OpenCut-app/OpenCut",
+      "stars": 99511,
+      "license": "MIT",
+      "pushed": "2026-09-24"
+    },
+    {
+      "id": "openchatcut",
+      "name": "OpenChatCut",
+      "url": "https://openchatcut.com",
+      "logo": "/assets/brands/openchatcut-auto.webp",
+      "category": "devtools",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-08-05",
+      "i18n": {
+        "en": {
+          "desc": "Local-first conversational video editor with a professional multi-track timeline, agent skills, and MCP integration.",
+          "chips": [
+            "video",
+            "MCP",
+            "local-first"
+          ]
+        },
+        "zh": {
+          "desc": "本地优先的对话式视频剪辑工具，带专业多轨时间线、agent skills 和 MCP 集成。",
+          "chips": [
+            "视频",
+            "MCP",
+            "本地优先"
+          ]
+        },
+        "ja": {
+          "desc": "ローカルファーストの対話型動画エディタ。マルチトラックのタイムライン、エージェントスキル、MCP 連携を備えています。",
+          "chips": [
+            "video",
+            "MCP",
+            "local-first"
+          ]
+        }
+      },
+      "repo": "0xsline/OpenChatCut",
+      "stars": 3374,
+      "license": "AGPL-3.0",
+      "pushed": "2026-11-12"
+    },
+    {
+      "id": "openpipe",
+      "name": "OpenPipe",
+      "url": "https://openpipe.ai",
+      "logo": "/assets/brands/openpipe-auto.webp",
+      "category": "ai",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-08-05",
+      "i18n": {
+        "en": {
+          "desc": "Fine-tuning and agent reinforcement-learning tooling that turns expensive prompts into cheaper task-specific models.",
+          "chips": [
+            "fine-tuning",
+            "RL",
+            "agents"
+          ]
+        },
+        "zh": {
+          "desc": "微调与 agent 强化学习工具链，把昂贵的 prompt 调用换成更便宜的专用模型。",
+          "chips": [
+            "微调",
+            "强化学习",
+            "agents"
+          ]
+        },
+        "ja": {
+          "desc": "高コストなプロンプトを、より安価なタスク特化モデルに置き換えるための、ファインチューニングと強化学習のツール群。",
+          "chips": [
+            "fine-tuning",
+            "RL",
+            "agents"
+          ]
+        }
+      },
+      "repo": "OpenPipe/OpenPipe",
+      "stars": 2839,
+      "license": "Apache-2.0",
+      "pushed": "2024-05-25"
+    },
+    {
+      "id": "opencost",
+      "name": "OpenCost",
+      "url": "https://opencost.io",
+      "logo": "/assets/brands/opencost-auto.webp",
+      "category": "infra",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-08-05",
+      "i18n": {
+        "en": {
+          "desc": "CNCF cost monitoring for Kubernetes and cloud spend, with per-workload attribution instead of one opaque invoice.",
+          "chips": [
+            "FinOps",
+            "Kubernetes",
+            "cost"
+          ]
+        },
+        "zh": {
+          "desc": "CNCF 的 Kubernetes 与云成本监控，把账单拆到每个工作负载，而不是一张看不懂的总账。",
+          "chips": [
+            "FinOps",
+            "Kubernetes",
+            "成本"
+          ]
+        },
+        "ja": {
+          "desc": "Kubernetes とクラウド費用の CNCF コストモニタリング。ワークロード単位で費用を可視化します。",
+          "chips": [
+            "FinOps",
+            "Kubernetes",
+            "cost"
+          ]
+        }
+      },
+      "repo": "opencost/opencost",
+      "stars": 6836,
+      "license": "Apache-2.0",
+      "pushed": "2026-11-25"
+    },
+    {
+      "id": "opendal",
+      "name": "Apache OpenDAL",
+      "url": "https://opendal.apache.org",
+      "logo": "/assets/brands/opendal-auto.webp",
+      "category": "infra",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-08-05",
+      "i18n": {
+        "en": {
+          "desc": "One data access layer for every storage backend — S3, GCS, HDFS, and dozens more behind a single API.",
+          "chips": [
+            "storage",
+            "Rust",
+            "Apache"
+          ]
+        },
+        "zh": {
+          "desc": "统一的数据访问层：S3、GCS、HDFS 等几十种存储后端共用一套 API。",
+          "chips": [
+            "存储",
+            "Rust",
+            "Apache"
+          ]
+        },
+        "ja": {
+          "desc": "あらゆるストレージバックエンドを 1 つの API に統合するデータアクセスレイヤー。",
+          "chips": [
+            "storage",
+            "Rust",
+            "Apache"
+          ]
+        }
+      },
+      "repo": "apache/opendal",
+      "stars": 5507,
+      "license": "Apache-2.0",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "open-policy-agent",
+      "name": "Open Policy Agent",
+      "url": "https://www.openpolicyagent.org",
+      "logo": "/assets/brands/openpolicyagent-auto.webp",
+      "category": "security",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-08-05",
+      "i18n": {
+        "en": {
+          "desc": "CNCF-graduated general-purpose policy engine. Keeps authorization and admission rules out of application code.",
+          "chips": [
+            "policy",
+            "CNCF",
+            "authz"
+          ]
+        },
+        "zh": {
+          "desc": "CNCF 毕业项目，通用策略引擎；把授权和准入规则从业务代码里剥离出来统一管理。",
+          "chips": [
+            "策略",
+            "CNCF",
+            "授权"
+          ]
+        },
+        "ja": {
+          "desc": "CNCF の Graduated プロジェクトである汎用ポリシーエンジン。認可やアドミッション制御のルールをアプリコードから切り離します。",
+          "chips": [
+            "policy",
+            "CNCF",
+            "authz"
+          ]
+        }
+      },
+      "repo": "open-policy-agent/opa",
+      "stars": 12534,
+      "license": "Apache-2.0",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "openllmetry",
+      "name": "OpenLLMetry",
+      "url": "https://www.traceloop.com/openllmetry",
+      "logo": "/assets/brands/openllmetry-auto.png",
+      "category": "observability",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-08-05",
+      "i18n": {
+        "en": {
+          "desc": "OpenTelemetry-based observability for LLM and agent apps — traces, prompts, token cost, and quality signals.",
+          "chips": [
+            "LLM",
+            "tracing",
+            "OpenTelemetry"
+          ]
+        },
+        "zh": {
+          "desc": "基于 OpenTelemetry 的 LLM 与 agent 应用可观测性：调用链、prompt、token 成本和质量信号。",
+          "chips": [
+            "LLM",
+            "链路追踪",
+            "OpenTelemetry"
+          ]
+        },
+        "ja": {
+          "desc": "OpenTelemetry ベースの、LLM・エージェントアプリ向け可観測性ツール。トレース、プロンプト、トークンコスト、品質シグナルを追えます。",
+          "chips": [
+            "LLM",
+            "tracing",
+            "OpenTelemetry"
+          ]
+        }
+      },
+      "repo": "traceloop/openllmetry",
+      "stars": 7558,
+      "license": "Apache-2.0",
+      "pushed": "2026-11-26"
+    },
+    {
+      "id": "openbb",
+      "name": "OpenBB",
+      "url": "https://openbb.co",
+      "logo": "/assets/brands/openbb-auto.png",
+      "category": "knowledge",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-08-05",
+      "i18n": {
+        "en": {
+          "desc": "Open data platform for investment research — market data, analytics, and an API built for analysts, quants, and agents.",
+          "chips": [
+            "market data",
+            "research",
+            "API"
+          ]
+        },
+        "zh": {
+          "desc": "面向投研的开放数据平台：行情数据、分析工具，以及为分析师、量化和 agent 准备的 API。",
+          "chips": [
+            "行情数据",
+            "研究",
+            "API"
+          ]
+        },
+        "ja": {
+          "desc": "投資リサーチのためのオープンなデータプラットフォーム。マーケットデータと分析機能に加え、アナリスト、クオンツ、エージェント向けの API を備えています。",
+          "chips": [
+            "market data",
+            "research",
+            "API"
+          ]
+        }
+      },
+      "repo": "openbq-org/OpenBB",
+      "stars": 75801,
+      "license": "NOASSERTION",
+      "pushed": "2026-11-25"
+    },
+    {
+      "id": "open-design",
+      "name": "Open Design",
+      "url": "https://open-design.ai",
+      "logo": "/assets/brands/opendesign-auto.webp",
+      "category": "devtools",
+      "source": "curated",
+      "auto": false,
+      "added": "2026-08-06",
+      "i18n": {
+        "en": {
+          "desc": "Local-first design workspace that turns your coding agent into the design engine — prototypes, decks, and pages exported as real HTML, PDF, or PPTX.",
+          "chips": [
+            "design",
+            "local-first",
+            "BYOK"
+          ]
+        },
+        "zh": {
+          "desc": "本地优先的设计工作台：让 coding agent 变成设计引擎，产出可直接导出为 HTML、PDF、PPTX 的原型、幻灯片和页面。",
+          "chips": [
+            "设计",
+            "本地优先",
+            "BYOK"
+          ]
+        },
+        "ja": {
+          "desc": "ローカルファーストのデザインワークスペース。コーディングエージェントをデザインエンジンにして、プロトタイプ、スライド、ページを HTML・PDF・PPTX として書き出せます。",
+          "chips": [
+            "design",
+            "local-first",
+            "BYOK"
+          ]
+        }
+      },
+      "repo": "nexu-io/open-design",
+      "stars": 109862,
+      "license": "Apache-2.0",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "openmausbot",
+      "name": "OpenMausBot",
+      "url": "https://www.supamaus.com/products/openmausbot",
+      "logo": "/assets/brands/openmausbot-auto.png",
+      "category": "devtools",
+      "source": "GitHub",
+      "auto": true,
+      "added": "2026-08-14",
+      "i18n": {
+        "en": {
+          "desc": "Open-source Grok Bot alternative with a virtual machine that bots can use. Auto-discovered from GitHub.",
+          "chips": [
+            "agents",
+            "bots",
+            "sandbox"
+          ]
+        },
+        "zh": {
+          "desc": "开源的 Grok Bot 替代品，自带可供机器人使用的虚拟机。（自动收录，来源：GitHub）",
+          "chips": [
+            "agents",
+            "bots",
+            "sandbox"
+          ]
+        },
+        "ja": {
+          "desc": "ボットが使える仮想マシンを備えた、オープンソースの Grok Bot 代替。（GitHub から自動収録）",
+          "chips": [
+            "agents",
+            "bots",
+            "sandbox"
+          ]
+        }
+      },
+      "repo": "milind-soni/OpenMausBot",
+      "stars": 28544,
+      "license": "Apache-2.0",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "openbot",
+      "name": "openbot",
+      "url": "https://www.copilotkit.ai/openbot",
+      "logo": "/assets/brands/openbot-auto.png",
+      "category": "devtools",
+      "source": "GitHub",
+      "auto": true,
+      "added": "2026-08-20",
+      "i18n": {
+        "en": {
+          "desc": "Open-source AI coworkers that each get a computer of their own — a browser, files and tools — with every action decided before it happens and recorded after. Works with any AG-UI agent. Auto-discovered from GitHub.",
+          "chips": [
+            "devtools",
+            "agents",
+            "workflow"
+          ]
+        },
+        "zh": {
+          "desc": "开源 AI 同事，每个都有自己的电脑（浏览器、文件和工具），每一步操作事前决策、事后留痕。可接入任意 AG-UI 智能体。（自动收录，来源：GitHub）",
+          "chips": [
+            "devtools",
+            "agents",
+            "workflow"
+          ]
+        },
+        "ja": {
+          "desc": "それぞれが専用のコンピューター（ブラウザ、ファイル、ツール）を持つオープンソースの AI 同僚。すべての操作は実行前に判断され、実行後に記録されます。任意の AG-UI エージェントに対応。（GitHub から自動収録）",
+          "chips": [
+            "devtools",
+            "agents",
+            "workflow"
+          ]
+        }
+      },
+      "repo": "CopilotKit/OpenBot",
+      "stars": 13806,
+      "license": "MIT",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "openwam",
+      "name": "OpenWAM",
+      "url": "https://openwam-official.github.io/",
+      "logo": "/assets/brands/openwam-auto.png",
+      "category": "ai",
+      "source": "GitHub",
+      "auto": true,
+      "added": "2026-09-22",
+      "i18n": {
+        "en": {
+          "desc": "An open, modular framework for systematic world–action model pretraining; the official research code. Auto-discovered from GitHub.",
+          "chips": [
+            "AI",
+            "robotics",
+            "world models"
+          ]
+        },
+        "zh": {
+          "desc": "面向世界–动作模型（World–Action Model）系统化预训练的开放、模块化框架，论文官方代码。（自动收录，来源：GitHub）",
+          "chips": [
+            "AI",
+            "robotics",
+            "world models"
+          ]
+        },
+        "ja": {
+          "desc": "ワールド・アクションモデルの体系的な事前学習に向けた、オープンでモジュール式のフレームワーク（論文の公式実装）。（GitHub から自動収録）",
+          "chips": [
+            "AI",
+            "robotics",
+            "world models"
+          ]
+        }
+      },
+      "repo": "OpenWAM-Official/OpenWAM",
+      "stars": 1223,
+      "license": "Apache-2.0",
+      "pushed": "2026-11-27"
+    },
+    {
+      "id": "opendots",
+      "name": "OpenDots",
+      "url": "https://www.copilotkit.ai/opendots",
+      "logo": "/assets/brands/opendots-auto.png",
+      "category": "ai",
+      "source": "GitHub",
+      "auto": true,
+      "added": "2026-10-04",
+      "i18n": {
+        "en": {
+          "desc": "Your always-on AI coworkers that move between text, calls, and Slack. Auto-discovered from GitHub.",
+          "chips": [
+            "AI",
+            "LLM",
+            "agents"
+          ]
+        },
+        "zh": {
+          "desc": "全天候在线的 AI 同事，可在文字、通话和 Slack 之间自由切换。（自动收录，来源：GitHub）",
+          "chips": [
+            "AI",
+            "LLM",
+            "agents"
+          ]
+        },
+        "ja": {
+          "desc": "テキスト、通話、Slack を行き来する、常時稼働の AI 同僚。（GitHub から自動収録）",
+          "chips": [
+            "AI",
+            "LLM",
+            "agents"
+          ]
+        }
+      },
+      "repo": "CopilotKit/OpenDots",
+      "stars": 6788,
+      "license": "MIT",
+      "pushed": "2026-11-27"
+    },
+    {
+      "repo": "openfilm/openfilm",
+      "stars": 9617,
+      "license": "MIT",
+      "pushed": "2026-11-27",
+      "id": "openfilm",
+      "name": "openfilm",
+      "url": "https://openfilm.dev",
+      "logo": "/assets/brands/openfilm-auto.png",
+      "category": "devtools",
+      "source": "GitHub",
+      "auto": true,
+      "added": "2026-10-19",
+      "i18n": {
+        "en": {
+          "desc": "The open source AI video agent: turns any coding agent into a video agent, with an editor to change anything it makes. Auto-discovered from GitHub.",
+          "chips": [
+            "devtools",
+            "agents",
+            "workflow"
+          ]
+        },
+        "zh": {
+          "desc": "The open source AI video agent: turns any coding agent into a video agent, with an editor to change anything it makes.（自动收录，来源：GitHub）",
+          "chips": [
+            "devtools",
+            "agents",
+            "workflow"
+          ]
+        },
+        "ja": {
+          "desc": "The open source AI video agent: turns any coding agent into a video agent, with an editor to change anything it makes.（GitHub から自動収録）",
+          "chips": [
+            "devtools",
+            "agents",
+            "workflow"
+          ]
+        }
+      }
+    }
+  ],
+  "radar": [
+    {
+      "id": "opendashboards",
+      "name": "opendashboards",
+      "url": "https://opendashboards.com",
+      "category": "observability",
+      "source": "GitHub",
+      "stars": 520,
+      "points": 0,
+      "found": "2026-11-27",
+      "desc": "Open Source Claude Dashboards"
+    },
+    {
+      "id": "openscreens",
+      "name": "OpenScreens",
+      "url": "https://github.com/burakgon/OpenScreens/releases/latest",
+      "category": "devtools",
+      "source": "GitHub",
+      "stars": 314,
+      "points": 0,
+      "found": "2026-11-27",
+      "desc": "Remote desktop for Mac, iPhone and iPad. Free and open source. Controls Macs with Apple's High Performance screen sharing, and Linux, Windows and Raspberry Pi over VNC…"
+    },
+    {
+      "id": "opencalory",
+      "name": "openCalory",
+      "url": "https://opencalory.vercel.app",
+      "category": "ai",
+      "source": "GitHub",
+      "stars": 159,
+      "points": 0,
+      "found": "2026-11-27",
+      "desc": "Free, self-hostable, offline-first calorie & macro tracker PWA with adaptive TDEE, SQLite/Turso sync, and BYOK AI meal scanning."
+    },
+    {
+      "id": "openly",
+      "name": "Openly",
+      "url": "https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist/",
+      "category": "ai",
+      "source": "Hacker News",
+      "stars": 0,
+      "points": 226,
+      "found": "2026-11-27",
+      "desc": "Anthropic Staff Openly Talk About ‘Taking Over the World’, Claims Max Tegmark"
+    },
+    {
+      "id": "openvorld",
+      "name": "OpenVorld",
+      "url": "https://openvorld.com",
+      "category": "devtools",
+      "source": "GitHub",
+      "stars": 31,
+      "points": 0,
+      "found": "2026-11-27",
+      "desc": "An open-source harness for AI agents, shown as a living pixel-art world. Every project is a vorld: a crew, a shared folder, and writs you approve. Local-first."
+    },
+    {
+      "id": "openpromoter",
+      "name": "openpromoter",
+      "url": "https://openpromoter.com",
+      "category": "ai",
+      "source": "GitHub",
+      "stars": 37,
+      "points": 0,
+      "found": "2026-11-27",
+      "desc": "Open-source affiliate and referral program software for SaaS. A self-hosted alternative to Rewardful, FirstPromoter and Tolt with Stripe, Paddle and Lemon Squeezy…"
+    },
+    {
+      "id": "openfabriq",
+      "name": "openfabriq",
+      "url": "https://openfabriq.dev",
+      "category": "devtools",
+      "source": "GitHub",
+      "stars": 37,
+      "points": 0,
+      "found": "2026-11-27",
+      "desc": "Your AI software factory, as code: agents that triage, implement, review and fix your GitHub repository, described in readable files and run with Claude Code on your…"
+    },
+    {
+      "id": "openshot",
+      "name": "openshot",
+      "url": "https://brownlucia.github.io/openshot/",
+      "category": "devtools",
+      "source": "GitHub",
+      "stars": 295,
+      "points": 0,
+      "found": "2026-11-27",
+      "desc": "Openshot for Windows 10/11. Edits video clips on a timeline with drag-and-drop trimming, transitions, titles and audio tracks, then exports finished projects to…"
+    }
+  ],
+  "checked": "2026-11-27",
+  "log": [
+    {
+      "date": "2026-11-03",
+      "type": "hidden",
+      "id": "openhands",
+      "name": "OpenHands"
+    }
+  ]
+}

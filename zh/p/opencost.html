@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>(function(){try{var t=localStorage.getItem("xopen-theme")||"light";document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme="light";}})()</script>
+  <title>OpenCost — 基础设施 · xopen Open Family</title>
+  <meta name="description" content="CNCF 的 Kubernetes 与云成本监控，把账单拆到每个工作负载，而不是一张看不懂的总账。">
+  <meta name="theme-color" content="#f6f7f9">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://xopen.io/zh/p/opencost.html">
+  <meta property="og:title" content="OpenCost — 基础设施 · xopen Open Family">
+  <meta property="og:description" content="CNCF 的 Kubernetes 与云成本监控，把账单拆到每个工作负载，而不是一张看不懂的总账。">
+  <meta property="og:image" content="https://xopen.io/assets/og-default.png?v=20261126">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="OpenCost — 基础设施 · xopen Open Family">
+  <meta name="twitter:image" content="https://xopen.io/assets/og-default.png?v=20261126">
+  <link rel="canonical" href="https://xopen.io/zh/p/opencost.html">
+  <link rel="alternate" hreflang="en" href="https://xopen.io/p/opencost.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://xopen.io/zh/p/opencost.html">
+  <link rel="alternate" hreflang="ja-JP" href="https://xopen.io/ja/p/opencost.html">
+  <link rel="alternate" hreflang="x-default" href="https://xopen.io/p/opencost.html">
+  <link rel="icon" type="image/png" href="/assets/favicon-logo.png?v=20260511a">
+  <link rel="apple-touch-icon" href="/assets/xopen-logo-192.png?v=20260511a">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="alternate" type="application/rss+xml" title="xopen · Open Family" href="/feed.xml">
+  <link rel="alternate" type="application/feed+json" title="xopen · Open Family" href="/feed.json">
+  <link rel="preload" href="/assets/fonts/newsreader-latin-roman.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/newsreader-latin-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/xopen-ledger.css?v=20261129a">
+  <script src="/assets/xopen-site.js?v=20261129a" defer></script>
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "OpenCost",
+    "url": "https://xopen.io/zh/p/opencost.html",
+    "description": "CNCF 的 Kubernetes 与云成本监控，把账单拆到每个工作负载，而不是一张看不懂的总账。",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "xopen",
+      "url": "https://xopen.io/"
+    },
+    "about": {
+      "@type": "SoftwareApplication",
+      "name": "OpenCost",
+      "description": "CNCF 的 Kubernetes 与云成本监控，把账单拆到每个工作负载，而不是一张看不懂的总账。",
+      "url": "https://opencost.io",
+      "codeRepository": "https://github.com/opencost/opencost",
+      "license": "https://spdx.org/licenses/Apache-2.0.html"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "xopen",
+        "item": "https://xopen.io/zh/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "OpenCost",
+        "item": "https://xopen.io/zh/p/opencost.html"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到索引</a>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="/zh/" aria-label="xopen">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="12" r="2.6" fill="var(--accent)"/></svg></span>
+        <span class="nav-brand-text"><b>x</b><span class="word">open</span><span class="tld">.io</span></span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="/zh/">索引</a>
+        <a href="/zh/alternatives.html">开放替代</a>
+        <a href="/zh/radar.html">雷达</a>
+        <a href="/zh/about.html">关于</a>
+      </nav>
+      <div class="nav-side">
+        <button type="button" class="nav-cmd" data-cmd-open aria-label="打开全局命令面板">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span class="nav-cmd-label">搜索</span>
+          <kbd>⌘K</kbd>
+        </button>
+        <span class="nav-lang"><a href="/p/opencost.html">EN</a><a href="/zh/p/opencost.html" aria-current="true">中文</a><a href="/ja/p/opencost.html">日本語</a></span>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换深色或浅色主题" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <a class="nav-cta" href="/zh/feedback.html">提交项目<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="mast proj">
+      <div>
+        <p class="proj-crumb"><span class="cat-dot" data-cat="infra" aria-hidden="true"></span><a href="/zh/">Open Family</a> / 基础设施</p>
+        <h1><img src="/assets/brands/opencost-auto.webp" alt="" width="60" height="60"><span class="o"><i>Open</i><b>Cost</b></span></h1>
+        <p class="lead">CNCF 的 Kubernetes 与云成本监控，把账单拆到每个工作负载，而不是一张看不懂的总账。</p>
+        <div class="proj-tags"><span>#FinOps</span><span>#Kubernetes</span><span>#成本</span></div>
+        <div class="action-row"><a class="button" href="https://opencost.io" target="_blank" rel="noopener">访问官网<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="ghost" href="https://github.com/opencost/opencost" target="_blank" rel="noopener">opencost/opencost ↗</a><a class="ghost" href="/zh/#opencost">返回索引</a></div>
+      </div>
+      <dl class="facts"><div><dt>分类</dt><span class="ldr"></span><dd>基础设施</dd></div><div><dt>许可证</dt><span class="ldr"></span><dd>Apache-2.0</dd></div><div><dt>Star</dt><span class="ldr"></span><dd>6,836</dd></div><div><dt>最近提交</dt><span class="ldr"></span><dd>2026-11-25</dd></div><div><dt>收录于</dt><span class="ldr"></span><dd>2026-08-05</dd></div><div><dt>来源</dt><span class="ldr"></span><dd>人工收录</dd></div><div><dt>链接巡检</dt><span class="ldr"></span><dd>2026-11-27 可达</dd></div></dl>
+    </section>
+
+    <section class="band">
+      <div class="shead"><h2>基础设施里的其他项目。</h2><p>索引中同一分类的其他条目。</p></div>
+      <div class="more-grid"><a class="more-card" href="/zh/p/opendal.html"><img src="/assets/brands/opendal-auto.webp" alt="" width="28" height="28" loading="lazy"><span class="mc-name"><span class="o">Apache <i>Open</i><b>DAL</b></span></span><span class="mc-star">★ 5.5k</span></a><a class="more-card" href="/zh/p/opensearch.html"><img src="/assets/brands/opensearch-original.png" alt="" width="28" height="28" loading="lazy"><span class="mc-name"><span class="o"><i>Open</i><b>Search</b></span></span><span class="mc-star">★ 14.1k</span></a><a class="more-card" href="/zh/p/openstack.html"><img class="on-dark" src="/assets/brands/openstack-original.svg" alt="" width="28" height="28" loading="lazy"><span class="mc-name"><span class="o"><i>Open</i><b>Stack</b></span></span><span class="mc-star">★ 6.1k</span></a><a class="more-card" href="/zh/p/opentofu.html"><img src="/assets/brands/opentofu-original.png" alt="" width="28" height="28" loading="lazy"><span class="mc-name"><span class="o"><i>Open</i><b>Tofu</b></span></span><span class="mc-star">★ 31k</span></a><a class="more-card" href="/zh/p/openwrt.html"><img src="/assets/brands/openwrt.svg" alt="" width="28" height="28" loading="lazy"><span class="mc-name"><span class="o"><i>Open</i><b>Wrt</b></span></span><span class="mc-star">★ 29.4k</span></a></div>
+    </section>
+
+    <section class="band">
+      <div class="shead"><h2>链接到这一页。</h2><p>如果这是你的项目，欢迎使用这个徽章。无需申请，没有附加条件。</p></div>
+      <p class="badge-preview"><img src="/assets/featured-on-xopen.svg?v=20261126" alt="Featured on xopen" width="186" height="28"></p>
+      <div class="badge-code-wrap"><pre class="badge-code"><code>[![Featured on xopen](https://xopen.io/assets/featured-on-xopen.svg)](https://xopen.io/zh/p/opencost.html)</code></pre><button type="button" class="copy-code-btn" data-copy-code data-done="已复制 ✓">复制</button></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-row">
+      <span>© 2026 xopen · 一张策展的开放生态地图。</span>
+      <div class="footer-links"><a href="/zh/">索引</a><a href="/zh/alternatives.html">开放替代</a><a href="/zh/guestbook.html">留言板</a><a href="/zh/feedback.html">反馈</a><a href="/zh/about.html">关于</a><a href="/zh/privacy.html">隐私</a><a href="/">English</a><a href="/ja/">日本語</a><a href="/feed.xml">RSS</a></div>
+    </div>
+  </footer>
+</body>
+</html>

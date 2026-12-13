@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="186" height="28" viewBox="0 0 186 28" role="img" aria-label="Featured on xopen">
+  <title>Featured on xopen</title>
+  <defs>
+    <linearGradient id="xo-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1118"/>
+      <stop offset="100%" stop-color="#141b28"/>
+    </linearGradient>
+    <linearGradient id="xo-right" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111824"/>
+      <stop offset="100%" stop-color="#0b1019"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="185" height="27" rx="6" fill="url(#xo-bg)" stroke="#ffffff" stroke-opacity="0.16"/>
+  <path d="M113 1h66.5a5.5 5.5 0 0 1 5.5 5.5v15a5.5 5.5 0 0 1-5.5 5.5H113V1z" fill="url(#xo-right)"/>
+  <line x1="113" y1="1" x2="113" y2="27" stroke="#ffffff" stroke-opacity="0.14"/>
+  <circle cx="14" cy="14" r="3" fill="#10e896"/>
+  <circle cx="14" cy="14" r="5.5" fill="#10e896" fill-opacity="0.22"/>
+  <text x="24" y="17.5" fill="#cbd5e1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.9">FEATURED ON</text>
+  <g font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="16" fill="#f2f5fa">
+    <text x="122" y="19"><tspan font-weight="700">x</tspan><tspan font-style="italic" fill="#a0abbe">open</tspan><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#10e896">.io</tspan></text>
+  </g>
+</svg>

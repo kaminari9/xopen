@@ -1,0 +1,937 @@
+{
+  "updated": "2026-08-05",
+  "items": [
+    {
+      "id": "notion",
+      "proprietary": "Notion",
+      "category": "docs",
+      "intent": {
+        "en": "notes, docs, and a team wiki in one workspace",
+        "zh": "笔记、文档和团队 wiki 合在一个工作区",
+        "ja": "ノート・ドキュメント・チーム wiki をひとつに"
+      },
+      "why": {
+        "en": "You want your team's knowledge base in a database you control, exportable and self-hostable.",
+        "zh": "你希望团队的知识库放在自己可控、可导出、可自托管的数据库里。"
+      },
+      "alternatives": [
+        {
+          "name": "AppFlowy",
+          "url": "https://appflowy.com",
+          "license": "AGPL-3.0",
+          "self_host": true,
+          "note": {
+            "en": "Closest Notion-style block editor, local-first, AI optional.",
+            "zh": "最接近 Notion 的块编辑器，本地优先，AI 可选。"
+          }
+        },
+        {
+          "name": "AFFiNE",
+          "url": "https://affine.pro",
+          "license": "MIT",
+          "self_host": true,
+          "note": {
+            "en": "Docs and an infinite whiteboard in the same canvas.",
+            "zh": "文档与无限白板共用一块画布。"
+          }
+        },
+        {
+          "name": "Outline",
+          "url": "https://www.getoutline.com",
+          "license": "BSL",
+          "self_host": true,
+          "note": {
+            "en": "Fast team wiki with strong search and SSO.",
+            "zh": "偏团队 wiki，搜索和 SSO 都扎实。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "airtable",
+      "proprietary": "Airtable",
+      "category": "data",
+      "intent": {
+        "en": "spreadsheet-database hybrid with views and automations",
+        "zh": "表格与数据库的混合体，带多视图和自动化",
+        "ja": "表計算とデータベースのハイブリッド"
+      },
+      "why": {
+        "en": "Row limits and per-seat pricing bite as soon as the base becomes useful.",
+        "zh": "一旦这张表真的好用，行数限制和按人头计费就开始咬人。"
+      },
+      "alternatives": [
+        {
+          "name": "NocoDB",
+          "url": "https://nocodb.com",
+          "license": "AGPL-3.0",
+          "self_host": true,
+          "note": {
+            "en": "Turns any Postgres or MySQL database into a smart spreadsheet.",
+            "zh": "把现成的 Postgres/MySQL 变成智能表格。"
+          }
+        },
+        {
+          "name": "Teable",
+          "url": "https://teable.ai",
+          "license": "AGPL-3.0",
+          "self_host": true,
+          "note": {
+            "en": "Postgres-backed, handles large tables without slowing down.",
+            "zh": "基于 Postgres，大表也不卡。"
+          }
+        },
+        {
+          "name": "Baserow",
+          "url": "https://baserow.io",
+          "license": "MIT/OSL",
+          "self_host": true,
+          "note": {
+            "en": "Plugin architecture, straightforward self-hosting.",
+            "zh": "插件化架构，自托管路径清晰。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "slack",
+      "proprietary": "Slack",
+      "category": "chat",
+      "intent": {
+        "en": "team chat with channels, threads, and integrations",
+        "zh": "带频道、话题和集成的团队聊天",
+        "ja": "チャンネルとスレッドのチームチャット"
+      },
+      "why": {
+        "en": "Message history limits and data residency rules push teams to self-host.",
+        "zh": "消息历史被截断、数据要留在自己境内，是团队自托管的主要原因。"
+      },
+      "alternatives": [
+        {
+          "name": "Mattermost",
+          "url": "https://mattermost.com",
+          "license": "MIT/AGPL",
+          "self_host": true,
+          "note": {
+            "en": "The enterprise-grade drop-in; strong compliance story.",
+            "zh": "企业级直接替代，合规能力强。"
+          }
+        },
+        {
+          "name": "Zulip",
+          "url": "https://zulip.com",
+          "license": "Apache-2.0",
+          "self_host": true,
+          "note": {
+            "en": "Topic-threaded model that actually scales to async teams.",
+            "zh": "话题式threading，异步团队真的扛得住。"
+          }
+        },
+        {
+          "name": "Rocket.Chat",
+          "url": "https://www.rocket.chat",
+          "license": "MIT",
+          "self_host": true,
+          "note": {
+            "en": "Chat plus omnichannel customer messaging.",
+            "zh": "聊天之外还带全渠道客服消息。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "datadog",
+      "proprietary": "Datadog",
+      "category": "observability",
+      "intent": {
+        "en": "traces, metrics, logs, and dashboards in one platform",
+        "zh": "链路、指标、日志和仪表盘一体化",
+        "ja": "トレース・メトリクス・ログを一つに"
+      },
+      "why": {
+        "en": "Per-host and per-GB billing turns observability into one of the largest infra line items.",
+        "zh": "按主机、按 GB 计费，会让可观测性变成基础设施账单里最大的一块。"
+      },
+      "alternatives": [
+        {
+          "name": "SigNoz",
+          "url": "https://signoz.io",
+          "license": "MIT/Apache-2.0",
+          "self_host": true,
+          "note": {
+            "en": "OpenTelemetry-native APM; one tool for all three signals.",
+            "zh": "原生 OpenTelemetry 的 APM，三种信号一套工具。"
+          }
+        },
+        {
+          "name": "OpenObserve",
+          "url": "https://openobserve.ai",
+          "license": "AGPL-3.0",
+          "self_host": true,
+          "family": "openobserve",
+          "note": {
+            "en": "Very low storage cost at high ingest volume.",
+            "zh": "高写入量下存储成本很低。"
+          }
+        },
+        {
+          "name": "OpenTelemetry",
+          "url": "https://opentelemetry.io",
+          "license": "Apache-2.0",
+          "self_host": true,
+          "family": "opentelemetry",
+          "note": {
+            "en": "Instrument once with the vendor-neutral standard, then choose a backend.",
+            "zh": "先用中立标准埋点，后端可以随时换。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hashicorp-vault",
+      "proprietary": "HashiCorp Vault",
+      "category": "security",
+      "intent": {
+        "en": "secrets storage, dynamic credentials, and encryption as a service",
+        "zh": "密钥存储、动态凭据和加密服务",
+        "ja": "シークレット管理と動的クレデンシャル"
+      },
+      "why": {
+        "en": "The BUSL relicensing left teams looking for a genuinely open successor.",
+        "zh": "改用 BUSL 之后，很多团队开始找真正开源的接棒者。"
+      },
+      "alternatives": [
+        {
+          "name": "OpenBao",
+          "url": "https://openbao.org",
+          "license": "MPL-2.0",
+          "self_host": true,
+          "family": "openbao",
+          "note": {
+            "en": "Linux Foundation fork of Vault; API-compatible migration path.",
+            "zh": "Linux 基金会下的 Vault 分支，API 兼容，迁移成本低。"
+          }
+        },
+        {
+          "name": "Infisical",
+          "url": "https://infisical.com",
+          "license": "MIT",
+          "self_host": true,
+          "note": {
+            "en": "Developer-first secrets with good CI and Kubernetes hooks.",
+            "zh": "开发者友好，CI 与 Kubernetes 集成顺手。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "terraform",
+      "proprietary": "Terraform",
+      "category": "infra",
+      "intent": {
+        "en": "declarative infrastructure as code across clouds",
+        "zh": "跨云的声明式基础设施即代码",
+        "ja": "クラウド横断の IaC"
+      },
+      "why": {
+        "en": "Same BUSL story: the workflow is a standard, the license no longer is.",
+        "zh": "同样是 BUSL 问题：工作流已成标准，许可证却不再开放。"
+      },
+      "alternatives": [
+        {
+          "name": "OpenTofu",
+          "url": "https://opentofu.org",
+          "license": "MPL-2.0",
+          "self_host": true,
+          "family": "opentofu",
+          "note": {
+            "en": "Linux Foundation fork; drop-in for existing HCL and state.",
+            "zh": "Linux 基金会分支，现有 HCL 和 state 可直接沿用。"
+          }
+        },
+        {
+          "name": "Pulumi",
+          "url": "https://www.pulumi.com",
+          "license": "Apache-2.0",
+          "self_host": true,
+          "note": {
+            "en": "Same job in real programming languages instead of HCL.",
+            "zh": "用真正的编程语言而不是 HCL 做同一件事。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "google-analytics",
+      "proprietary": "Google Analytics",
+      "category": "analytics",
+      "intent": {
+        "en": "website and product analytics",
+        "zh": "网站与产品分析",
+        "ja": "ウェブ・プロダクト分析"
+      },
+      "why": {
+        "en": "Cookie banners, GDPR exposure, and sampled data are all avoidable.",
+        "zh": "Cookie 弹窗、GDPR 风险和抽样数据，其实都可以避免。"
+      },
+      "alternatives": [
+        {
+          "name": "Plausible",
+          "url": "https://plausible.io",
+          "license": "AGPL-3.0",
+          "self_host": true,
+          "note": {
+            "en": "Cookie-free, tiny script, one readable dashboard.",
+            "zh": "无 Cookie，脚本极小，一页看完。"
+          }
+        },
+        {
+          "name": "Umami",
+          "url": "https://umami.is",
+          "license": "MIT",
+          "self_host": true,
+          "note": {
+            "en": "Lightest self-hosted option; runs next to your app.",
+            "zh": "最轻的自托管选项，跟应用放一起就行。"
+          }
+        },
+        {
+          "name": "OpenPanel",
+          "url": "https://openpanel.dev",
+          "license": "AGPL-3.0",
+          "self_host": true,
+          "family": "openpanel",
+          "note": {
+            "en": "Web plus product analytics with funnels and retention.",
+            "zh": "网站分析加产品分析，带漏斗和留存。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "zapier",
+      "proprietary": "Zapier",
+      "category": "automation",
+      "intent": {
+        "en": "connect apps and automate workflows without code",
+        "zh": "无代码连接应用、自动化流程",
+        "ja": "ノーコードでアプリを連携・自動化"
+      },
+      "why": {
+        "en": "Per-task pricing punishes exactly the workflows that succeed.",
+        "zh": "按任务计费，恰好惩罚那些跑得最成功的流程。"
+      },
+      "alternatives": [
+        {
+          "name": "n8n",
+          "url": "https://n8n.io",
+          "license": "Sustainable Use",
+          "self_host": true,
+          "note": {
+            "en": "Node-based, AI-agent friendly, unlimited runs when self-hosted.",
+            "zh": "节点式，适合接 AI agent，自托管无执行次数限制。"
+          }
+        },
+        {
+          "name": "Activepieces",
+          "url": "https://www.activepieces.com",
+          "license": "MIT",
+          "self_host": true,
+          "note": {
+            "en": "MIT-licensed with a friendly no-code builder.",
+            "zh": "MIT 许可，无代码编排界面友好。"
+          }
+        },
+        {
+          "name": "Windmill",
+          "url": "https://www.windmill.dev",
+          "license": "AGPL-3.0",
+          "self_host": true,
+          "note": {
+            "en": "Scripts first: turn Python or TypeScript into workflows and UIs.",
+            "zh": "以脚本为核心：Python/TypeScript 直接变流程和界面。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "figma",
+      "proprietary": "Figma",
+      "category": "design",
+      "intent": {
+        "en": "collaborative interface design in the browser",
+        "zh": "浏览器里的协作式界面设计",
+        "ja": "ブラウザで共同 UI デザイン"
+      },
+      "why": {
+        "en": "Design files are core IP; some teams need them on their own servers.",
+        "zh": "设计文件属于核心资产，有些团队必须放在自己的服务器上。"
+      },
+      "alternatives": [
+        {
+          "name": "Penpot",
+          "url": "https://penpot.app",
+          "license": "MPL-2.0",
+          "self_host": true,
+          "note": {
+            "en": "The mature open design tool; standards-based SVG and CSS.",
+            "zh": "成熟的开源设计工具，基于标准 SVG 与 CSS。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "postman",
+      "proprietary": "Postman",
+      "category": "devtools",
+      "intent": {
+        "en": "API client for testing and documenting endpoints",
+        "zh": "用于调试和记录接口的 API 客户端",
+        "ja": "API のテストとドキュメント化"
+      },
+      "why": {
+        "en": "Forced cloud sync of API collections is a hard no for many teams.",
+        "zh": "接口集合被强制云同步，对很多团队是红线。"
+      },
+      "alternatives": [
+        {
+          "name": "Bruno",
+          "url": "https://www.usebruno.com",
+          "license": "MIT",
+          "self_host": true,
+          "note": {
+            "en": "Collections are plain files in your git repo. No cloud.",
+            "zh": "集合就是 git 仓库里的普通文件，不上云。"
+          }
+        },
+        {
+          "name": "Hoppscotch",
+          "url": "https://hoppscotch.io",
+          "license": "MIT",
+          "self_host": true,
+          "note": {
+            "en": "Fast browser-based client; self-host the whole thing.",
+            "zh": "浏览器里就能用，也可整套自托管。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "firebase",
+      "proprietary": "Firebase",
+      "category": "backend",
+      "intent": {
+        "en": "hosted backend: database, auth, storage, and functions",
+        "zh": "托管后端：数据库、认证、存储和函数",
+        "ja": "ホスト型バックエンド一式"
+      },
+      "why": {
+        "en": "Lock-in plus unpredictable scaling costs; Postgres is a safer floor.",
+        "zh": "既被锁定又难预估成本，Postgres 是更稳的底座。"
+      },
+      "alternatives": [
+        {
+          "name": "Supabase",
+          "url": "https://supabase.com",
+          "license": "Apache-2.0",
+          "self_host": true,
+          "note": {
+            "en": "Postgres with auth, realtime, storage, and edge functions.",
+            "zh": "Postgres 之上补齐认证、实时、存储和边缘函数。"
+          }
+        },
+        {
+          "name": "Appwrite",
+          "url": "https://appwrite.io",
+          "license": "BSD-3",
+          "self_host": true,
+          "note": {
+            "en": "Batteries-included backend with solid SDK coverage.",
+            "zh": "开箱即用的后端，SDK 覆盖面广。"
+          }
+        },
+        {
+          "name": "PocketBase",
+          "url": "https://pocketbase.io",
+          "license": "MIT",
+          "self_host": true,
+          "note": {
+            "en": "One Go binary with SQLite; perfect for small products.",
+            "zh": "单个 Go 二进制加 SQLite，小产品最省心。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "auth0",
+      "proprietary": "Auth0",
+      "category": "security",
+      "intent": {
+        "en": "hosted identity: login, SSO, and user management",
+        "zh": "托管身份体系：登录、SSO 和用户管理",
+        "ja": "ホスト型 ID 基盤"
+      },
+      "why": {
+        "en": "MAU-based pricing scales with your success, not your usage of the feature.",
+        "zh": "按月活计费，账单跟着你的增长走，而不是跟着功能用量走。"
+      },
+      "alternatives": [
+        {
+          "name": "Keycloak",
+          "url": "https://www.keycloak.org",
+          "license": "Apache-2.0",
+          "self_host": true,
+          "note": {
+            "en": "The enterprise default; every protocol you will ever need.",
+            "zh": "企业默认选项，协议支持最全。"
+          }
+        },
+        {
+          "name": "Zitadel",
+          "url": "https://zitadel.com",
+          "license": "Apache-2.0",
+          "self_host": true,
+          "note": {
+            "en": "Modern multi-tenant IAM with a much lighter footprint.",
+            "zh": "现代多租户 IAM，部署负担轻很多。"
+          }
+        },
+        {
+          "name": "OpenFGA",
+          "url": "https://openfga.dev",
+          "license": "Apache-2.0",
+          "self_host": true,
+          "family": "openfga",
+          "note": {
+            "en": "Pairs with any of these for Zanzibar-style fine-grained authorization.",
+            "zh": "与上面任一搭配，做 Zanzibar 式细粒度授权。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "launchdarkly",
+      "proprietary": "LaunchDarkly",
+      "category": "devtools",
+      "intent": {
+        "en": "feature flags and progressive rollouts",
+        "zh": "功能开关与渐进式发布",
+        "ja": "フィーチャーフラグと段階的リリース"
+      },
+      "why": {
+        "en": "Flag logic ends up wired through your whole codebase — keep it portable.",
+        "zh": "开关逻辑会渗透整个代码库，最好从一开始就保持可迁移。"
+      },
+      "alternatives": [
+        {
+          "name": "OpenFeature",
+          "url": "https://openfeature.dev",
+          "license": "Apache-2.0",
+          "self_host": true,
+          "family": "openfeature",
+          "note": {
+            "en": "CNCF standard API — swap providers without touching app code.",
+            "zh": "CNCF 标准接口，换供应商不用改业务代码。"
+          }
+        },
+        {
+          "name": "Flagsmith",
+          "url": "https://flagsmith.com",
+          "license": "BSD-3",
+          "self_host": true,
+          "note": {
+            "en": "Full flag platform you can run yourself.",
+            "zh": "完整的开关平台，可自行部署。"
+          }
+        },
+        {
+          "name": "Unleash",
+          "url": "https://www.getunleash.io",
+          "license": "Apache-2.0",
+          "self_host": true,
+          "note": {
+            "en": "Mature rollout strategies and a strong SDK lineup.",
+            "zh": "发布策略成熟，SDK 阵容强。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "capcut",
+      "proprietary": "CapCut",
+      "category": "creative",
+      "intent": {
+        "en": "timeline video editing for short-form content",
+        "zh": "面向短视频的时间线剪辑",
+        "ja": "ショート動画のタイムライン編集"
+      },
+      "why": {
+        "en": "Watermarks, account requirements, and uploads of footage you may not want to upload.",
+        "zh": "水印、强制登录，以及把素材上传到别人服务器这件事本身。"
+      },
+      "alternatives": [
+        {
+          "name": "OpenCut",
+          "url": "https://opencut.app",
+          "license": "MIT",
+          "self_host": true,
+          "family": "opencut",
+          "note": {
+            "en": "The direct open counterpart; browser or desktop, no watermark.",
+            "zh": "最直接的开源对位，网页或桌面都能用，没有水印。"
+          }
+        },
+        {
+          "name": "OpenChatCut",
+          "url": "https://openchatcut.com",
+          "license": "Apache-2.0",
+          "self_host": true,
+          "family": "openchatcut",
+          "note": {
+            "en": "Local-first and conversational, with agent skills and MCP.",
+            "zh": "本地优先的对话式剪辑，带 agent skills 和 MCP。"
+          }
+        },
+        {
+          "name": "Kdenlive",
+          "url": "https://kdenlive.org",
+          "license": "GPL-3.0",
+          "self_host": true,
+          "note": {
+            "en": "The long-standing desktop NLE when you need real depth.",
+            "zh": "需要专业深度时，老牌桌面非线性剪辑。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "chatgpt",
+      "proprietary": "ChatGPT",
+      "category": "ai",
+      "intent": {
+        "en": "a chat interface in front of large language models",
+        "zh": "大模型之上的对话界面",
+        "ja": "LLM のチャット UI"
+      },
+      "why": {
+        "en": "You want the same interface over your own models, keys, and documents.",
+        "zh": "你想要同样的界面，但底下接自己的模型、密钥和文档。"
+      },
+      "alternatives": [
+        {
+          "name": "Open WebUI",
+          "url": "https://openwebui.com",
+          "license": "BSD-3",
+          "self_host": true,
+          "family": "open-webui",
+          "note": {
+            "en": "Self-hosted UI for local and cloud models, with RAG and tools.",
+            "zh": "自托管界面，本地与云端模型通吃，带 RAG 和工具。"
+          }
+        },
+        {
+          "name": "LibreChat",
+          "url": "https://librechat.ai",
+          "license": "MIT",
+          "self_host": true,
+          "note": {
+            "en": "Multi-provider chat with agents, presets, and team accounts.",
+            "zh": "多供应商聊天，支持 agent、预设和团队账号。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dropbox",
+      "proprietary": "Dropbox",
+      "category": "storage",
+      "intent": {
+        "en": "file sync and sharing across devices and people",
+        "zh": "跨设备、跨人的文件同步与共享",
+        "ja": "ファイル同期と共有"
+      },
+      "why": {
+        "en": "Storage is cheap; paying per seat to keep your own files is not.",
+        "zh": "存储本身很便宜，为存自己的文件按人头付费才贵。"
+      },
+      "alternatives": [
+        {
+          "name": "Nextcloud",
+          "url": "https://nextcloud.com",
+          "license": "AGPL-3.0",
+          "self_host": true,
+          "note": {
+            "en": "Files plus calendar, contacts, and office — a full suite.",
+            "zh": "文件之外还有日历、通讯录和办公套件。"
+          }
+        },
+        {
+          "name": "Seafile",
+          "url": "https://www.seafile.com",
+          "license": "GPL-2.0/AGPL",
+          "self_host": true,
+          "note": {
+            "en": "Focused purely on fast, reliable sync at scale.",
+            "zh": "专注做一件事：大规模下依然快而稳的同步。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "salesforce",
+      "proprietary": "Salesforce",
+      "category": "crm",
+      "intent": {
+        "en": "customer relationship management and sales pipeline",
+        "zh": "客户关系管理与销售流水线",
+        "ja": "CRM と営業パイプライン"
+      },
+      "why": {
+        "en": "Per-seat pricing plus paid add-ons for things most teams consider baseline.",
+        "zh": "按人头收费，还要为很多团队眼里的基础功能单独加钱。"
+      },
+      "alternatives": [
+        {
+          "name": "Twenty",
+          "url": "https://twenty.com",
+          "license": "AGPL-3.0",
+          "self_host": true,
+          "note": {
+            "en": "Modern CRM built like a product, not a config surface.",
+            "zh": "当成产品来做的现代 CRM，而不是一堆配置项。"
+          }
+        },
+        {
+          "name": "EspoCRM",
+          "url": "https://www.espocrm.com",
+          "license": "AGPL-3.0",
+          "self_host": true,
+          "note": {
+            "en": "Mature and customisable; runs fine on a small VPS.",
+            "zh": "成熟、可定制，小 VPS 就能跑起来。"
+          }
+        },
+        {
+          "name": "Odoo",
+          "url": "https://www.odoo.com",
+          "license": "LGPL-3.0",
+          "self_host": true,
+          "note": {
+            "en": "CRM as one module of a full open business suite.",
+            "zh": "CRM 只是这套开源商业套件里的一个模块。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tableau",
+      "proprietary": "Tableau",
+      "category": "bi",
+      "intent": {
+        "en": "business intelligence dashboards and self-serve analytics",
+        "zh": "商业智能仪表盘与自助分析",
+        "ja": "BI ダッシュボードとセルフサービス分析"
+      },
+      "why": {
+        "en": "Licences scale with viewers, so sharing insight across the company gets taxed.",
+        "zh": "按查看人数授权，等于给「让更多人看到数据」这件事收税。"
+      },
+      "alternatives": [
+        {
+          "name": "Metabase",
+          "url": "https://www.metabase.com",
+          "license": "AGPL-3.0",
+          "self_host": true,
+          "note": {
+            "en": "The fastest path from a database to a dashboard non-engineers use.",
+            "zh": "从数据库到「非技术同事真的会用」的看板，路径最短。"
+          }
+        },
+        {
+          "name": "Apache Superset",
+          "url": "https://superset.apache.org",
+          "license": "Apache-2.0",
+          "self_host": true,
+          "note": {
+            "en": "Deeper charting and a SQL Lab for analysts who live in SQL.",
+            "zh": "图表更深，SQL Lab 适合天天写 SQL 的分析师。"
+          }
+        },
+        {
+          "name": "Lightdash",
+          "url": "https://www.lightdash.com",
+          "license": "MIT",
+          "self_host": true,
+          "note": {
+            "en": "Built on dbt metrics, so definitions stay in version control.",
+            "zh": "基于 dbt 指标，口径定义留在版本管理里。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1password",
+      "proprietary": "1Password",
+      "category": "security",
+      "intent": {
+        "en": "password manager and shared team vaults",
+        "zh": "密码管理与团队共享保险库",
+        "ja": "パスワード管理とチーム共有 vault"
+      },
+      "why": {
+        "en": "Your credential store is the one place you most want to be able to audit and host yourself.",
+        "zh": "凭据库恰恰是最该能自己审计、自己托管的那个地方。"
+      },
+      "alternatives": [
+        {
+          "name": "Bitwarden",
+          "url": "https://bitwarden.com",
+          "license": "AGPL-3.0/GPL",
+          "self_host": true,
+          "note": {
+            "en": "Open-source clients and server; the direct like-for-like swap.",
+            "zh": "客户端与服务端均开源，最直接的对位替换。"
+          }
+        },
+        {
+          "name": "Vaultwarden",
+          "url": "https://github.com/dani-garcia/vaultwarden",
+          "license": "AGPL-3.0",
+          "self_host": true,
+          "note": {
+            "en": "Lightweight Rust server that speaks the Bitwarden protocol.",
+            "zh": "Rust 写的轻量服务端，兼容 Bitwarden 协议。"
+          }
+        },
+        {
+          "name": "Passbolt",
+          "url": "https://www.passbolt.com",
+          "license": "AGPL-3.0",
+          "self_host": true,
+          "note": {
+            "en": "Team-first sharing model with per-secret permissions.",
+            "zh": "以团队协作为核心，权限可以细到单条密钥。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "zendesk",
+      "proprietary": "Zendesk",
+      "category": "support",
+      "intent": {
+        "en": "customer support inbox, tickets, and live chat",
+        "zh": "客服工单、共享收件箱与在线聊天",
+        "ja": "カスタマーサポートの受信箱とチケット"
+      },
+      "why": {
+        "en": "Per-agent pricing punishes a growing support team, and the conversation history is the asset.",
+        "zh": "按坐席收费，客服团队一扩就贵；而对话历史本身才是资产。"
+      },
+      "alternatives": [
+        {
+          "name": "Chatwoot",
+          "url": "https://www.chatwoot.com",
+          "license": "MIT",
+          "self_host": true,
+          "note": {
+            "en": "Omnichannel inbox — web chat, email, and social in one place.",
+            "zh": "全渠道收件箱：网页聊天、邮件、社交平台合一。"
+          }
+        },
+        {
+          "name": "FreeScout",
+          "url": "https://freescout.net",
+          "license": "AGPL-3.0",
+          "self_host": true,
+          "note": {
+            "en": "Lightweight shared mailbox; runs on ordinary PHP hosting.",
+            "zh": "轻量共享邮箱，普通 PHP 主机就能跑。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mailchimp",
+      "proprietary": "Mailchimp",
+      "category": "marketing",
+      "intent": {
+        "en": "newsletters, campaigns, and subscriber management",
+        "zh": "邮件通讯、营销活动与订阅者管理",
+        "ja": "ニュースレターと購読者管理"
+      },
+      "why": {
+        "en": "Billed by list size whether or not you send, and your list is meant to be portable.",
+        "zh": "按名单人数计费，发不发都要付钱——而名单本该是可以随时搬走的。"
+      },
+      "alternatives": [
+        {
+          "name": "Listmonk",
+          "url": "https://listmonk.app",
+          "license": "AGPL-3.0",
+          "self_host": true,
+          "note": {
+            "en": "One Go binary, millions of subscribers, bring your own SMTP.",
+            "zh": "单个 Go 二进制，百万级订阅者，自带 SMTP 即可。"
+          }
+        },
+        {
+          "name": "Mautic",
+          "url": "https://mautic.org",
+          "license": "GPL-3.0",
+          "self_host": true,
+          "note": {
+            "en": "Full marketing automation once campaigns get conditional.",
+            "zh": "当活动开始有分支逻辑时，这是完整的营销自动化。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jira",
+      "proprietary": "Jira",
+      "category": "devtools",
+      "intent": {
+        "en": "issue tracking and project planning for software teams",
+        "zh": "软件团队的问题跟踪与项目规划",
+        "ja": "ソフトウェアチームの課題管理と計画"
+      },
+      "why": {
+        "en": "Heavy, expensive per seat, and hard to leave once the workflow lives inside it.",
+        "zh": "笨重、按人头贵，而且工作流一旦长在里面就很难搬走。"
+      },
+      "alternatives": [
+        {
+          "name": "Plane",
+          "url": "https://plane.so",
+          "license": "AGPL-3.0",
+          "self_host": true,
+          "note": {
+            "en": "Modern issues, cycles, and modules without the ceremony.",
+            "zh": "现代的 issue / cycle / module，没那么多仪式感。"
+          }
+        },
+        {
+          "name": "OpenProject",
+          "url": "https://www.openproject.org",
+          "license": "GPL-3.0",
+          "self_host": true,
+          "note": {
+            "en": "Classic project management with Gantt charts, budgets, and roadmaps.",
+            "zh": "传统项目管理路线：甘特图、预算、路线图俱全。"
+          }
+        },
+        {
+          "name": "Taiga",
+          "url": "https://taiga.io",
+          "license": "AGPL-3.0",
+          "self_host": true,
+          "note": {
+            "en": "Agile-first with clean scrum and kanban boards.",
+            "zh": "以敏捷为先，scrum 与看板都很干净。"
+          }
+        }
+      ]
+    }
+  ]
+}

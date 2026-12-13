@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>(function(){try{var t=localStorage.getItem("xopen-theme")||"light";document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme="light";}})()</script>
+  <title>OpenTelemetry — Observability · xopen Open Family</title>
+  <meta name="description" content="Vendor-neutral observability framework for traces, metrics, logs, APIs, SDKs, collectors, and instrumentation.">
+  <meta name="theme-color" content="#f6f7f9">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://xopen.io/p/opentelemetry.html">
+  <meta property="og:title" content="OpenTelemetry — Observability · xopen Open Family">
+  <meta property="og:description" content="Vendor-neutral observability framework for traces, metrics, logs, APIs, SDKs, collectors, and instrumentation.">
+  <meta property="og:image" content="https://xopen.io/assets/og-default.png?v=20261126">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="OpenTelemetry — Observability · xopen Open Family">
+  <meta name="twitter:image" content="https://xopen.io/assets/og-default.png?v=20261126">
+  <link rel="canonical" href="https://xopen.io/p/opentelemetry.html">
+  <link rel="alternate" hreflang="en" href="https://xopen.io/p/opentelemetry.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://xopen.io/zh/p/opentelemetry.html">
+  <link rel="alternate" hreflang="ja-JP" href="https://xopen.io/ja/p/opentelemetry.html">
+  <link rel="alternate" hreflang="x-default" href="https://xopen.io/p/opentelemetry.html">
+  <link rel="icon" type="image/png" href="/assets/favicon-logo.png?v=20260511a">
+  <link rel="apple-touch-icon" href="/assets/xopen-logo-192.png?v=20260511a">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="alternate" type="application/rss+xml" title="xopen · Open Family" href="/feed.xml">
+  <link rel="alternate" type="application/feed+json" title="xopen · Open Family" href="/feed.json">
+  <link rel="preload" href="/assets/fonts/newsreader-latin-roman.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/newsreader-latin-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/xopen-ledger.css?v=20261129a">
+  <script src="/assets/xopen-site.js?v=20261129a" defer></script>
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "OpenTelemetry",
+    "url": "https://xopen.io/p/opentelemetry.html",
+    "description": "Vendor-neutral observability framework for traces, metrics, logs, APIs, SDKs, collectors, and instrumentation.",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "xopen",
+      "url": "https://xopen.io/"
+    },
+    "about": {
+      "@type": "SoftwareApplication",
+      "name": "OpenTelemetry",
+      "description": "Vendor-neutral observability framework for traces, metrics, logs, APIs, SDKs, collectors, and instrumentation.",
+      "url": "https://opentelemetry.io",
+      "codeRepository": "https://github.com/open-telemetry/opentelemetry-collector",
+      "license": "https://spdx.org/licenses/Apache-2.0.html"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "xopen",
+        "item": "https://xopen.io/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "OpenTelemetry",
+        "item": "https://xopen.io/p/opentelemetry.html"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the index</a>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="/" aria-label="xopen">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="12" r="2.6" fill="var(--accent)"/></svg></span>
+        <span class="nav-brand-text"><b>x</b><span class="word">open</span><span class="tld">.io</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/">Index</a>
+        <a href="/alternatives.html">Alternatives</a>
+        <a href="/radar.html">Radar</a>
+        <a href="/about.html">About</a>
+      </nav>
+      <div class="nav-side">
+        <button type="button" class="nav-cmd" data-cmd-open aria-label="Open command palette">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span class="nav-cmd-label">Search</span>
+          <kbd>⌘K</kbd>
+        </button>
+        <span class="nav-lang"><a href="/p/opentelemetry.html" aria-current="true">EN</a><a href="/zh/p/opentelemetry.html">中文</a><a href="/ja/p/opentelemetry.html">日本語</a></span>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle dark or light theme" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <a class="nav-cta" href="/feedback.html">Suggest<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="mast proj">
+      <div>
+        <p class="proj-crumb"><span class="cat-dot" data-cat="observability" aria-hidden="true"></span><a href="/">Open Family</a> / Observability</p>
+        <h1><img class="on-dark" src="/assets/brands/opentelemetry.svg" alt="" width="60" height="60"><span class="o"><i>Open</i><b>Telemetry</b></span></h1>
+        <p class="lead">Vendor-neutral observability framework for traces, metrics, logs, APIs, SDKs, collectors, and instrumentation.</p>
+        <div class="proj-tags"><span>#CNCF</span><span>#traces</span><span>#metrics</span></div>
+        <div class="action-row"><a class="button" href="https://opentelemetry.io" target="_blank" rel="noopener">Visit site<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="ghost" href="https://github.com/open-telemetry/opentelemetry-collector" target="_blank" rel="noopener">open-telemetry/opentelemetry-collector ↗</a><a class="ghost" href="/#opentelemetry">Back to the index</a></div>
+      </div>
+      <dl class="facts"><div><dt>Category</dt><span class="ldr"></span><dd>Observability</dd></div><div><dt>Licence</dt><span class="ldr"></span><dd>Apache-2.0</dd></div><div><dt>Stars</dt><span class="ldr"></span><dd>7,815</dd></div><div><dt>Last push</dt><span class="ldr"></span><dd>2026-11-26</dd></div><div><dt>Added</dt><span class="ldr"></span><dd>2026-06-20</dd></div><div><dt>Source</dt><span class="ldr"></span><dd>curated by hand</dd></div><div><dt>Link check</dt><span class="ldr"></span><dd>reachable 2026-11-27</dd></div></dl>
+    </section>
+
+    <section class="band">
+      <div class="shead"><h2>An open alternative to</h2><p>Listed in the alternatives section as a replacement for these tools.</p></div>
+      <div class="run-chips"><a class="swap-chip" href="/alternatives/datadog.html">Datadog</a></div>
+    </section>
+
+    <section class="band">
+      <div class="shead"><h2>More in Observability.</h2><p>Other entries in the same category of the index.</p></div>
+      <div class="more-grid"><a class="more-card" href="/p/openllmetry.html"><img src="/assets/brands/openllmetry-auto.png" alt="" width="28" height="28" loading="lazy"><span class="mc-name"><span class="o"><i>Open</i><b>LLMetry</b></span></span><span class="mc-star">★ 7.6k</span></a><a class="more-card" href="/p/openobserve.html"><img src="/assets/brands/openobserve.webp" alt="" width="28" height="28" loading="lazy"><span class="mc-name"><span class="o"><i>Open</i><b>Observe</b></span></span><span class="mc-star">★ 23.2k</span></a><a class="more-card" href="/p/openpanel.html"><img src="/assets/brands/openpanel.webp" alt="" width="28" height="28" loading="lazy"><span class="mc-name"><span class="o"><i>Open</i><b>Panel</b></span></span><span class="mc-star">★ 7.3k</span></a><a class="more-card" href="/p/openreplay.html"><img src="/assets/brands/openreplay.webp" alt="" width="28" height="28" loading="lazy"><span class="mc-name"><span class="o"><i>Open</i><b>Replay</b></span></span><span class="mc-star">★ 13.2k</span></a><a class="more-card" href="/p/openstatus.html"><img src="/assets/brands/openstatus.webp" alt="" width="28" height="28" loading="lazy"><span class="mc-name"><span class="o"><i>open</i><b>status</b></span></span><span class="mc-star">★ 9.3k</span></a></div>
+    </section>
+
+    <section class="band">
+      <div class="shead"><h2>Link to this page.</h2><p>If this is your project, you are welcome to use the badge. No permission needed, no strings attached.</p></div>
+      <p class="badge-preview"><img src="/assets/featured-on-xopen.svg?v=20261126" alt="Featured on xopen" width="186" height="28"></p>
+      <div class="badge-code-wrap"><pre class="badge-code"><code>[![Featured on xopen](https://xopen.io/assets/featured-on-xopen.svg)](https://xopen.io/p/opentelemetry.html)</code></pre><button type="button" class="copy-code-btn" data-copy-code data-done="Copied ✓">Copy</button></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-row">
+      <span>© 2026 xopen · A curated map of the open ecosystem.</span>
+      <div class="footer-links"><a href="/">Index</a><a href="/alternatives.html">Alternatives</a><a href="/guestbook.html">Guestbook</a><a href="/feedback.html">Feedback</a><a href="/about.html">About</a><a href="/privacy.html">Privacy</a><a href="/zh/">中文</a><a href="/ja/">日本語</a><a href="/feed.xml">RSS</a></div>
+    </div>
+  </footer>
+</body>
+</html>

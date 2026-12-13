@@ -1,0 +1,53 @@
+name: Submit an Open* Project
+description: Suggest an open-source project for the Open Family directory on xopen.io
+title: "[Open Family] "
+labels: ["directory", "submission"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Project Name
+      placeholder: e.g. OpenTelemetry
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official Website URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub Repository (owner/name)
+      placeholder: e.g. open-telemetry/opentelemetry-collector
+    validations:
+      required: false
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - ai
+        - devtools
+        - infra
+        - security
+        - observability
+        - knowledge
+    validations:
+      required: true
+  - type: textarea
+    id: desc_en
+    attributes:
+      label: Short Description (English)
+      description: One neutral, concise sentence describing what the project does.
+    validations:
+      required: true
+  - type: textarea
+    id: desc_zh
+    attributes:
+      label: Short Description (Chinese / Optional)
+      description: 一句简洁中立的中文简介（可选）。
+    validations:
+      required: false

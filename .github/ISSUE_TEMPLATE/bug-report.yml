@@ -1,0 +1,24 @@
+name: Bug Report / Broken Link
+description: Report a broken link, translation issue, or generator bug
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Open Family Directory
+        - Open Alternatives Matrix
+        - Static Site Generator / Automation Script
+        - Trilingual Copy / Translation
+        - Frontend UI / Accessibility
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened?
+      description: Include the affected page URL or script command and what you expected instead.
+    validations:
+      required: true

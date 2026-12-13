@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>(function(){try{var t=localStorage.getItem("xopen-theme")||"light";document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme="light";}})()</script>
+  <title>留言板 · xopen 中文</title>
+  <meta name="description" content="在 xopen 留言：打个招呼、推荐你喜欢的开放项目，或者告诉我们目录里还缺什么。">
+  <meta name="theme-color" content="#f6f7f9">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://xopen.io/zh/guestbook.html">
+  <meta property="og:title" content="留言板 · xopen 中文">
+  <meta property="og:description" content="在 xopen 留言：打个招呼、推荐你喜欢的开放项目，或者告诉我们目录里还缺什么。">
+  <meta property="og:image" content="https://xopen.io/assets/og-default.png?v=20261126">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="留言板 · xopen 中文">
+  <meta name="twitter:image" content="https://xopen.io/assets/og-default.png?v=20261126">
+  <link rel="canonical" href="https://xopen.io/zh/guestbook.html">
+  <link rel="alternate" hreflang="en" href="https://xopen.io/guestbook.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://xopen.io/zh/guestbook.html">
+  <link rel="alternate" hreflang="ja-JP" href="https://xopen.io/ja/guestbook.html">
+  <link rel="icon" type="image/png" href="/assets/favicon-logo.png?v=20260511a">
+  <link rel="apple-touch-icon" href="/assets/xopen-logo-192.png?v=20260511a">
+  <link rel="alternate" type="application/rss+xml" title="xopen · Open Family" href="/feed.xml">
+  <link rel="alternate" type="application/feed+json" title="xopen · Open Family" href="/feed.json">
+  <link rel="preload" href="/assets/fonts/newsreader-latin-roman.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/newsreader-latin-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/xopen-ledger.css?v=20261129a">
+  <script src="/assets/xopen-site.js?v=20261129a" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到内容</a>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="/zh/" aria-label="xopen 中文首页">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="12" r="2.6" fill="var(--accent)"/></svg></span>
+        <span class="nav-brand-text"><b>x</b><span class="word">open</span><span class="tld">.io</span></span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="/zh/">索引</a>
+        <a href="/zh/alternatives.html">开放替代</a>
+        <a href="/zh/radar.html">雷达</a>
+        <a href="/zh/about.html">关于</a>
+      </nav>
+      <div class="nav-side">
+        <button type="button" class="nav-cmd" data-cmd-open aria-label="打开命令面板">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span class="nav-cmd-label">搜索</span>
+          <kbd>⌘K</kbd>
+        </button>
+        <span class="nav-lang">
+          <a href="/guestbook.html">EN</a>
+          <a href="/zh/guestbook.html" aria-current="true">中文</a>
+          <a href="/ja/guestbook.html">日本語</a>
+        </span>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="切换深色或浅色主题" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <a class="nav-cta" href="/zh/feedback.html">提交项目
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <h1>随便留句话。</h1>
+        <p class="lead">这是 xopen 的公开留言墙。打个招呼、安利一个开放项目、或者吐槽目录里某张卡片——写完立刻公开显示。</p>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="wrap guestbook"
+           data-guestbook
+           data-sending-message="发布中…"
+           data-success-message="已发布，谢谢你来过。"
+           data-error-message="留言没能发布。"
+           data-loading-message="正在加载留言…"
+           data-empty-message="还没有留言，你可以是第一个。"
+           data-count-label="{n} 条留言"
+           data-reply-label="xopen 回复"
+           data-just-now-label="刚刚">
+        <div class="panel guestbook-compose">
+          <h2>写点什么</h2>
+          <p class="guestbook-note">昵称和链接都可以不填，不需要注册也不用邮箱。留言即时显示，垃圾内容会被清理。</p>
+          <form class="feedback-form" data-guestbook-form>
+            <label>昵称
+              <input name="name" type="text" maxlength="40" placeholder="匿名" autocomplete="nickname">
+            </label>
+            <label>链接
+              <input name="link" type="text" maxlength="200" placeholder="你的站点或 GitHub（选填）" inputmode="url">
+            </label>
+            <label class="full">留言
+              <textarea name="message" maxlength="800" placeholder="你是怎么找到这里的？希望 xopen 接下来收录什么？" required></textarea>
+            </label>
+            <label class="hp-field" aria-hidden="true" tabindex="-1">Website
+              <input name="website" type="text" tabindex="-1" autocomplete="off">
+            </label>
+            <div class="full action-row">
+              <button class="button" type="submit">发布到留言墙
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <a class="ghost" href="/zh/feedback.html">改为私下反馈</a>
+            </div>
+            <div class="full status" data-guestbook-status aria-live="polite"></div>
+          </form>
+        </div>
+
+        <div class="guestbook-wall">
+          <div class="guestbook-wall-head">
+            <h2>留言墙</h2>
+            <span class="guestbook-count" data-guestbook-count></span>
+          </div>
+          <ul class="guestbook-list" data-guestbook-list aria-live="polite"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-row">
+      <span>© 2026 xopen · 开放生态的策展地图。</span>
+      <div class="footer-links"><a href="/zh/">索引</a><a href="/zh/alternatives.html">开放替代</a><a href="/zh/guestbook.html">留言板</a><a href="/zh/feedback.html">反馈</a><a href="/zh/about.html">关于</a><a href="/zh/privacy.html">隐私</a><a href="/feed.xml">RSS</a></div>
+    </div>
+  </footer>
+</body>
+</html>

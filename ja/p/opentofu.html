@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ja-JP">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>(function(){try{var t=localStorage.getItem("xopen-theme")||"light";document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme="light";}})()</script>
+  <title>OpenTofu — Infra · xopen Open Family</title>
+  <meta name="description" content="クラウドリソースを宣言的に作成・管理する、オープンな IaC（Infrastructure as Code）プロジェクト。">
+  <meta name="theme-color" content="#f6f7f9">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://xopen.io/ja/p/opentofu.html">
+  <meta property="og:title" content="OpenTofu — Infra · xopen Open Family">
+  <meta property="og:description" content="クラウドリソースを宣言的に作成・管理する、オープンな IaC（Infrastructure as Code）プロジェクト。">
+  <meta property="og:image" content="https://xopen.io/assets/og-default.png?v=20261126">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="OpenTofu — Infra · xopen Open Family">
+  <meta name="twitter:image" content="https://xopen.io/assets/og-default.png?v=20261126">
+  <link rel="canonical" href="https://xopen.io/ja/p/opentofu.html">
+  <link rel="alternate" hreflang="en" href="https://xopen.io/p/opentofu.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://xopen.io/zh/p/opentofu.html">
+  <link rel="alternate" hreflang="ja-JP" href="https://xopen.io/ja/p/opentofu.html">
+  <link rel="alternate" hreflang="x-default" href="https://xopen.io/p/opentofu.html">
+  <link rel="icon" type="image/png" href="/assets/favicon-logo.png?v=20260511a">
+  <link rel="apple-touch-icon" href="/assets/xopen-logo-192.png?v=20260511a">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="alternate" type="application/rss+xml" title="xopen · Open Family" href="/feed.xml">
+  <link rel="alternate" type="application/feed+json" title="xopen · Open Family" href="/feed.json">
+  <link rel="preload" href="/assets/fonts/newsreader-latin-roman.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/newsreader-latin-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/xopen-ledger.css?v=20261129a">
+  <script src="/assets/xopen-site.js?v=20261129a" defer></script>
+  <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "OpenTofu",
+    "url": "https://xopen.io/ja/p/opentofu.html",
+    "description": "クラウドリソースを宣言的に作成・管理する、オープンな IaC（Infrastructure as Code）プロジェクト。",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "xopen",
+      "url": "https://xopen.io/"
+    },
+    "about": {
+      "@type": "SoftwareApplication",
+      "name": "OpenTofu",
+      "description": "クラウドリソースを宣言的に作成・管理する、オープンな IaC（Infrastructure as Code）プロジェクト。",
+      "url": "https://opentofu.org",
+      "codeRepository": "https://github.com/opentofu/opentofu",
+      "license": "https://spdx.org/licenses/MPL-2.0.html"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "xopen",
+        "item": "https://xopen.io/ja/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "OpenTofu",
+        "item": "https://xopen.io/ja/p/opentofu.html"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">索引へスキップ</a>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="/ja/" aria-label="xopen">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="12" r="2.6" fill="var(--accent)"/></svg></span>
+        <span class="nav-brand-text"><b>x</b><span class="word">open</span><span class="tld">.io</span></span>
+      </a>
+      <nav class="nav-links" aria-label="メインナビゲーション">
+        <a href="/ja/">索引</a>
+        <a href="/ja/alternatives.html">代替候補</a>
+        <a href="/ja/radar.html">レーダー</a>
+        <a href="/ja/about.html">このサイト</a>
+      </nav>
+      <div class="nav-side">
+        <button type="button" class="nav-cmd" data-cmd-open aria-label="コマンドパレットを開く">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span class="nav-cmd-label">検索</span>
+          <kbd>⌘K</kbd>
+        </button>
+        <span class="nav-lang"><a href="/p/opentofu.html">EN</a><a href="/zh/p/opentofu.html">中文</a><a href="/ja/p/opentofu.html" aria-current="true">日本語</a></span>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="テーマ切り替え" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <a class="nav-cta" href="/ja/feedback.html">提案する<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="mast proj">
+      <div>
+        <p class="proj-crumb"><span class="cat-dot" data-cat="infra" aria-hidden="true"></span><a href="/ja/">Open Family</a> / Infra</p>
+        <h1><img src="/assets/brands/opentofu-original.png" alt="" width="60" height="60"><span class="o"><i>Open</i><b>Tofu</b></span></h1>
+        <p class="lead">クラウドリソースを宣言的に作成・管理する、オープンな IaC（Infrastructure as Code）プロジェクト。</p>
+        <div class="proj-tags"><span>#IaC</span><span>#cloud</span><span>#automation</span></div>
+        <div class="action-row"><a class="button" href="https://opentofu.org" target="_blank" rel="noopener">公式サイト<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="ghost" href="https://github.com/opentofu/opentofu" target="_blank" rel="noopener">opentofu/opentofu ↗</a><a class="ghost" href="/ja/#opentofu">索引に戻る</a></div>
+      </div>
+      <dl class="facts"><div><dt>カテゴリ</dt><span class="ldr"></span><dd>Infra</dd></div><div><dt>ライセンス</dt><span class="ldr"></span><dd>MPL-2.0</dd></div><div><dt>Star</dt><span class="ldr"></span><dd>31,024</dd></div><div><dt>最終更新</dt><span class="ldr"></span><dd>2026-11-27</dd></div><div><dt>収録日</dt><span class="ldr"></span><dd>2026-06-20</dd></div><div><dt>出典</dt><span class="ldr"></span><dd>手動で収録</dd></div><div><dt>リンクチェック</dt><span class="ldr"></span><dd>2026-11-27 到達可能</dd></div></dl>
+    </section>
+
+    <section class="band">
+      <div class="shead"><h2>次のツールの代替として</h2><p>「代替候補」で、これらのツールのオープンな代替として掲載しています。</p></div>
+      <div class="run-chips"><a class="swap-chip" href="/ja/alternatives.html#terraform">Terraform</a></div>
+    </section>
+
+    <section class="band">
+      <div class="shead"><h2>Infra のほかの項目。</h2><p>索引で同じカテゴリにあるプロジェクト。</p></div>
+      <div class="more-grid"><a class="more-card" href="/ja/p/opencost.html"><img src="/assets/brands/opencost-auto.webp" alt="" width="28" height="28" loading="lazy"><span class="mc-name"><span class="o"><i>Open</i><b>Cost</b></span></span><span class="mc-star">★ 6.8k</span></a><a class="more-card" href="/ja/p/opendal.html"><img src="/assets/brands/opendal-auto.webp" alt="" width="28" height="28" loading="lazy"><span class="mc-name"><span class="o">Apache <i>Open</i><b>DAL</b></span></span><span class="mc-star">★ 5.5k</span></a><a class="more-card" href="/ja/p/opensearch.html"><img src="/assets/brands/opensearch-original.png" alt="" width="28" height="28" loading="lazy"><span class="mc-name"><span class="o"><i>Open</i><b>Search</b></span></span><span class="mc-star">★ 14.1k</span></a><a class="more-card" href="/ja/p/openstack.html"><img class="on-dark" src="/assets/brands/openstack-original.svg" alt="" width="28" height="28" loading="lazy"><span class="mc-name"><span class="o"><i>Open</i><b>Stack</b></span></span><span class="mc-star">★ 6.1k</span></a><a class="more-card" href="/ja/p/openwrt.html"><img src="/assets/brands/openwrt.svg" alt="" width="28" height="28" loading="lazy"><span class="mc-name"><span class="o"><i>Open</i><b>Wrt</b></span></span><span class="mc-star">★ 29.4k</span></a></div>
+    </section>
+
+    <section class="band">
+      <div class="shead"><h2>このページにリンクする。</h2><p>ご自身のプロジェクトであれば、このバッジを自由にお使いください。許可は不要です。</p></div>
+      <p class="badge-preview"><img src="/assets/featured-on-xopen.svg?v=20261126" alt="Featured on xopen" width="186" height="28"></p>
+      <div class="badge-code-wrap"><pre class="badge-code"><code>[![Featured on xopen](https://xopen.io/assets/featured-on-xopen.svg)](https://xopen.io/ja/p/opentofu.html)</code></pre><button type="button" class="copy-code-btn" data-copy-code data-done="コピー済み ✓">コピー</button></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-row">
+      <span>© 2026 xopen · キュレーションされたオープンエコシステムの地図。</span>
+      <div class="footer-links"><a href="/ja/">索引</a><a href="/ja/alternatives.html">代替候補</a><a href="/ja/guestbook.html">ゲストブック</a><a href="/ja/feedback.html">フィードバック</a><a href="/ja/about.html">このサイト</a><a href="/ja/privacy.html">プライバシー</a><a href="/">English</a><a href="/zh/">中文</a><a href="/feed.xml">RSS</a></div>
+    </div>
+  </footer>
+</body>
+</html>

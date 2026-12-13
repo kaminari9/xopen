@@ -1,0 +1,210 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "xopen · Open Family",
+  "home_page_url": "https://xopen.io/",
+  "feed_url": "https://xopen.io/feed.json",
+  "description": "New entries in the xopen Open Family directory, plus raw radar finds. Auto-checked every 3 days.",
+  "language": "en",
+  "items": [
+    {
+      "id": "https://xopen.io/open-family.html#radar-opendashboards",
+      "url": "https://opendashboards.com",
+      "title": "opendashboards (radar)",
+      "content_text": "Open Source Claude Dashboards",
+      "date_published": "2026-11-27T00:00:00Z",
+      "tags": [
+        "Radar"
+      ]
+    },
+    {
+      "id": "https://xopen.io/open-family.html#radar-openscreens",
+      "url": "https://github.com/burakgon/OpenScreens/releases/latest",
+      "title": "OpenScreens (radar)",
+      "content_text": "Remote desktop for Mac, iPhone and iPad. Free and open source. Controls Macs with Apple's High Performance screen sharing, and Linux, Windows and Raspberry Pi over VNC…",
+      "date_published": "2026-11-27T00:00:00Z",
+      "tags": [
+        "Radar"
+      ]
+    },
+    {
+      "id": "https://xopen.io/open-family.html#radar-opencalory",
+      "url": "https://opencalory.vercel.app",
+      "title": "openCalory (radar)",
+      "content_text": "Free, self-hostable, offline-first calorie & macro tracker PWA with adaptive TDEE, SQLite/Turso sync, and BYOK AI meal scanning.",
+      "date_published": "2026-11-27T00:00:00Z",
+      "tags": [
+        "Radar"
+      ]
+    },
+    {
+      "id": "https://xopen.io/open-family.html#radar-openly",
+      "url": "https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist/",
+      "title": "Openly (radar)",
+      "content_text": "Anthropic Staff Openly Talk About ‘Taking Over the World’, Claims Max Tegmark",
+      "date_published": "2026-11-27T00:00:00Z",
+      "tags": [
+        "Radar"
+      ]
+    },
+    {
+      "id": "https://xopen.io/open-family.html#radar-openvorld",
+      "url": "https://openvorld.com",
+      "title": "OpenVorld (radar)",
+      "content_text": "An open-source harness for AI agents, shown as a living pixel-art world. Every project is a vorld: a crew, a shared folder, and writs you approve. Local-first.",
+      "date_published": "2026-11-27T00:00:00Z",
+      "tags": [
+        "Radar"
+      ]
+    },
+    {
+      "id": "https://xopen.io/open-family.html#radar-openpromoter",
+      "url": "https://openpromoter.com",
+      "title": "openpromoter (radar)",
+      "content_text": "Open-source affiliate and referral program software for SaaS. A self-hosted alternative to Rewardful, FirstPromoter and Tolt with Stripe, Paddle and Lemon Squeezy…",
+      "date_published": "2026-11-27T00:00:00Z",
+      "tags": [
+        "Radar"
+      ]
+    },
+    {
+      "id": "https://xopen.io/open-family.html#radar-openfabriq",
+      "url": "https://openfabriq.dev",
+      "title": "openfabriq (radar)",
+      "content_text": "Your AI software factory, as code: agents that triage, implement, review and fix your GitHub repository, described in readable files and run with Claude Code on your…",
+      "date_published": "2026-11-27T00:00:00Z",
+      "tags": [
+        "Radar"
+      ]
+    },
+    {
+      "id": "https://xopen.io/open-family.html#radar-openshot",
+      "url": "https://brownlucia.github.io/openshot/",
+      "title": "openshot (radar)",
+      "content_text": "Openshot for Windows 10/11. Edits video clips on a timeline with drag-and-drop trimming, transitions, titles and audio tracks, then exports finished projects to…",
+      "date_published": "2026-11-27T00:00:00Z",
+      "tags": [
+        "Radar"
+      ]
+    },
+    {
+      "id": "https://xopen.io/open-family.html#openfilm",
+      "url": "https://openfilm.dev",
+      "title": "openfilm",
+      "content_text": "The open source AI video agent: turns any coding agent into a video agent, with an editor to change anything it makes. Auto-discovered from GitHub.",
+      "date_published": "2026-10-19T00:00:00Z",
+      "tags": [
+        "Directory"
+      ]
+    },
+    {
+      "id": "https://xopen.io/open-family.html#opendots",
+      "url": "https://www.copilotkit.ai/opendots",
+      "title": "OpenDots",
+      "content_text": "Your always-on AI coworkers that move between text, calls, and Slack. Auto-discovered from GitHub.",
+      "date_published": "2026-10-04T00:00:00Z",
+      "tags": [
+        "Directory"
+      ]
+    },
+    {
+      "id": "https://xopen.io/open-family.html#openwam",
+      "url": "https://openwam-official.github.io/",
+      "title": "OpenWAM",
+      "content_text": "An open, modular framework for systematic world–action model pretraining; the official research code. Auto-discovered from GitHub.",
+      "date_published": "2026-09-22T00:00:00Z",
+      "tags": [
+        "Directory"
+      ]
+    },
+    {
+      "id": "https://xopen.io/open-family.html#openbot",
+      "url": "https://www.copilotkit.ai/openbot",
+      "title": "openbot",
+      "content_text": "Open-source AI coworkers that each get a computer of their own — a browser, files and tools — with every action decided before it happens and recorded after. Works with any AG-UI agent. Auto-discovered from GitHub.",
+      "date_published": "2026-08-20T00:00:00Z",
+      "tags": [
+        "Directory"
+      ]
+    },
+    {
+      "id": "https://xopen.io/open-family.html#openmausbot",
+      "url": "https://www.supamaus.com/products/openmausbot",
+      "title": "OpenMausBot",
+      "content_text": "Open-source Grok Bot alternative with a virtual machine that bots can use. Auto-discovered from GitHub.",
+      "date_published": "2026-08-14T00:00:00Z",
+      "tags": [
+        "Directory"
+      ]
+    },
+    {
+      "id": "https://xopen.io/open-family.html#open-design",
+      "url": "https://open-design.ai",
+      "title": "Open Design",
+      "content_text": "Local-first design workspace that turns your coding agent into the design engine — prototypes, decks, and pages exported as real HTML, PDF, or PPTX.",
+      "date_published": "2026-08-06T00:00:00Z",
+      "tags": [
+        "Directory"
+      ]
+    },
+    {
+      "id": "https://xopen.io/open-family.html#openbb",
+      "url": "https://openbb.co",
+      "title": "OpenBB",
+      "content_text": "Open data platform for investment research — market data, analytics, and an API built for analysts, quants, and agents.",
+      "date_published": "2026-08-05T00:00:00Z",
+      "tags": [
+        "Directory"
+      ]
+    },
+    {
+      "id": "https://xopen.io/open-family.html#openchatcut",
+      "url": "https://openchatcut.com",
+      "title": "OpenChatCut",
+      "content_text": "Local-first conversational video editor with a professional multi-track timeline, agent skills, and MCP integration.",
+      "date_published": "2026-08-05T00:00:00Z",
+      "tags": [
+        "Directory"
+      ]
+    },
+    {
+      "id": "https://xopen.io/open-family.html#opencost",
+      "url": "https://opencost.io",
+      "title": "OpenCost",
+      "content_text": "CNCF cost monitoring for Kubernetes and cloud spend, with per-workload attribution instead of one opaque invoice.",
+      "date_published": "2026-08-05T00:00:00Z",
+      "tags": [
+        "Directory"
+      ]
+    },
+    {
+      "id": "https://xopen.io/open-family.html#opencut",
+      "url": "https://opencut.app",
+      "title": "OpenCut",
+      "content_text": "Open-source video editor for web and desktop — multi-track timeline, no watermark, and a real alternative to closed editors.",
+      "date_published": "2026-08-05T00:00:00Z",
+      "tags": [
+        "Directory"
+      ]
+    },
+    {
+      "id": "https://xopen.io/open-family.html#opendal",
+      "url": "https://opendal.apache.org",
+      "title": "Apache OpenDAL",
+      "content_text": "One data access layer for every storage backend — S3, GCS, HDFS, and dozens more behind a single API.",
+      "date_published": "2026-08-05T00:00:00Z",
+      "tags": [
+        "Directory"
+      ]
+    },
+    {
+      "id": "https://xopen.io/open-family.html#openllmetry",
+      "url": "https://www.traceloop.com/openllmetry",
+      "title": "OpenLLMetry",
+      "content_text": "OpenTelemetry-based observability for LLM and agent apps — traces, prompts, token cost, and quality signals.",
+      "date_published": "2026-08-05T00:00:00Z",
+      "tags": [
+        "Directory"
+      ]
+    }
+  ]
+}

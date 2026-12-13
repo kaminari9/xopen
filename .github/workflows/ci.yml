@@ -1,0 +1,67 @@
+name: Verify xopen Build & Data
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Validate datasets & static build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Compile-check Python scripts
+        run: python3 -m py_compile scripts/*.py
+
+      - name: Validate JSON datasets
+        run: |
+          python3 - <<'EOF'
+          import json
+          from pathlib import Path
+
+          valid_cats = {"ai", "devtools", "infra", "security", "observability", "knowledge"}
+          of = json.loads(Path("data/open-family.json").read_text(encoding="utf-8"))
+          assert isinstance(of.get("entries"), list) and len(of["entries"]) > 0, "entries must be non-empty"
+          seen_ids = set()
+          for entry in of["entries"]:
+              eid = entry.get("id")
+              assert eid and eid not in seen_ids, f"invalid or duplicate open-family id: {eid}"
+              seen_ids.add(eid)
+              assert entry.get("name"), f"missing name for {eid}"
+              assert str(entry.get("url", "")).startswith(("https://", "http://")), f"invalid url for {eid}"
+              assert entry.get("category") in valid_cats, f"invalid category for {eid}: {entry.get('category')}"
+              i18n = entry.get("i18n", {})
+              assert i18n.get("en", {}).get("desc"), f"missing en desc for {eid}"
+              assert i18n.get("zh", {}).get("desc"), f"missing zh desc for {eid}"
+
+          al = json.loads(Path("data/alternatives.json").read_text(encoding="utf-8"))
+          items = al.get("items", [])
+          assert isinstance(items, list) and len(items) > 0, "alternatives items must be non-empty"
+          seen_alt_ids = set()
+          for item in items:
+              aid = item.get("id")
+              assert aid and aid not in seen_alt_ids, f"invalid or duplicate alternative id: {aid}"
+              seen_alt_ids.add(aid)
+              assert item.get("proprietary"), f"missing proprietary name for {aid}"
+              assert isinstance(item.get("alternatives"), list) and len(item["alternatives"]) > 0, f"empty alternatives for {aid}"
+              for alt in item["alternatives"]:
+                  assert alt.get("name"), f"missing alternative name under {aid}"
+                  assert str(alt.get("url", "")).startswith(("https://", "http://")), f"invalid alternative url under {aid}"
+
+          print(f"Validated {len(seen_ids)} Open Family entries and {len(seen_alt_ids)} proprietary tool groups.")
+          EOF
+
+      - name: Check Open Family generated pages are up to date
+        run: python3 scripts/build_open_family.py --check

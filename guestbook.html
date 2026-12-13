@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>(function(){try{var t=localStorage.getItem("xopen-theme")||"light";document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme="light";}})()</script>
+  <title>Guestbook · xopen</title>
+  <meta name="description" content="Leave a note on xopen — say hello, share an open project you like, or tell us what the directory is missing.">
+  <meta name="theme-color" content="#f6f7f9">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://xopen.io/guestbook.html">
+  <meta property="og:title" content="Guestbook · xopen">
+  <meta property="og:description" content="Leave a note on xopen — say hello, share an open project you like, or tell us what the directory is missing.">
+  <meta property="og:image" content="https://xopen.io/assets/og-default.png?v=20261126">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Guestbook · xopen">
+  <meta name="twitter:image" content="https://xopen.io/assets/og-default.png?v=20261126">
+  <link rel="canonical" href="https://xopen.io/guestbook.html">
+  <link rel="alternate" hreflang="en" href="https://xopen.io/guestbook.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://xopen.io/zh/guestbook.html">
+  <link rel="alternate" hreflang="ja-JP" href="https://xopen.io/ja/guestbook.html">
+  <link rel="icon" type="image/png" href="/assets/favicon-logo.png?v=20260511a">
+  <link rel="apple-touch-icon" href="/assets/xopen-logo-192.png?v=20260511a">
+  <link rel="alternate" type="application/rss+xml" title="xopen · Open Family" href="/feed.xml">
+  <link rel="alternate" type="application/feed+json" title="xopen · Open Family" href="/feed.json">
+  <link rel="preload" href="/assets/fonts/newsreader-latin-roman.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/newsreader-latin-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/xopen-ledger.css?v=20261129a">
+  <script src="/assets/xopen-site.js?v=20261129a" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="/" aria-label="xopen home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="12" r="2.6" fill="var(--accent)"/></svg></span>
+        <span class="nav-brand-text"><b>x</b><span class="word">open</span><span class="tld">.io</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/">Index</a>
+        <a href="/alternatives.html">Alternatives</a>
+        <a href="/radar.html">Radar</a>
+        <a href="/about.html">About</a>
+      </nav>
+      <div class="nav-side">
+        <button type="button" class="nav-cmd" data-cmd-open aria-label="Open command palette">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span class="nav-cmd-label">Search</span>
+          <kbd>⌘K</kbd>
+        </button>
+        <span class="nav-lang">
+          <a href="/guestbook.html" aria-current="true">EN</a>
+          <a href="/zh/guestbook.html">中文</a>
+          <a href="/ja/guestbook.html">日本語</a>
+        </span>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle dark or light theme" aria-pressed="false">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="icon-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <a class="nav-cta" href="/feedback.html">Suggest
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <h1>Leave a note.</h1>
+        <p class="lead">This is the open wall of xopen. Say hi, share a project you love, disagree with a card in the directory — it all shows up here, publicly and immediately.</p>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="wrap guestbook"
+           data-guestbook
+           data-sending-message="Posting…"
+           data-success-message="Posted. Thanks for stopping by."
+           data-error-message="Could not post your message."
+           data-loading-message="Loading messages…"
+           data-empty-message="No messages yet. Be the first one on the wall."
+           data-count-label="{n} messages"
+           data-reply-label="xopen replied"
+           data-just-now-label="just now">
+        <div class="panel guestbook-compose">
+          <h2>Write something</h2>
+          <p class="guestbook-note">Name and link are optional. No account, no email needed. Messages appear right away; anything spammy gets removed.</p>
+          <form class="feedback-form" data-guestbook-form>
+            <label>Name
+              <input name="name" type="text" maxlength="40" placeholder="Anonymous" autocomplete="nickname">
+            </label>
+            <label>Link
+              <input name="link" type="text" maxlength="200" placeholder="your site or GitHub (optional)" inputmode="url">
+            </label>
+            <label class="full">Message
+              <textarea name="message" maxlength="800" placeholder="What brought you here? What should xopen cover next?" required></textarea>
+            </label>
+            <label class="hp-field" aria-hidden="true" tabindex="-1">Website
+              <input name="website" type="text" tabindex="-1" autocomplete="off">
+            </label>
+            <div class="full action-row">
+              <button class="button" type="submit">Post to the wall
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <a class="ghost" href="/feedback.html">Send something private instead</a>
+            </div>
+            <div class="full status" data-guestbook-status aria-live="polite"></div>
+          </form>
+        </div>
+
+        <div class="guestbook-wall">
+          <div class="guestbook-wall-head">
+            <h2>The wall</h2>
+            <span class="guestbook-count" data-guestbook-count></span>
+          </div>
+          <ul class="guestbook-list" data-guestbook-list aria-live="polite"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-row">
+      <span>© 2026 xopen · A curated map of the open ecosystem.</span>
+      <div class="footer-links"><a href="/">Index</a><a href="/alternatives.html">Alternatives</a><a href="/guestbook.html">Guestbook</a><a href="/feedback.html">Feedback</a><a href="/about.html">About</a><a href="/privacy.html">Privacy</a><a href="/feed.xml">RSS</a></div>
+    </div>
+  </footer>
+</body>
+</html>

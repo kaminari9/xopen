@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin-feedback.html
+Disallow: /video-downloader/
+Disallow: /api/
+Disallow: /reports/
+Sitemap: https://xopen.io/sitemap.xml
